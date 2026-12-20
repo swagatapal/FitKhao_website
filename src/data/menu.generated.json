@@ -1,0 +1,3938 @@
+{
+ "syncedAt": "2026-12-20",
+ "dishes": [
+  {
+   "id": "DSH257",
+   "slug": "bajra-paratha",
+   "name": "Bajra Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 48,
+   "mrp": 59,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 408,
+    "protein": 12,
+    "carbs": 58,
+    "fat": 13.5
+   },
+   "ingredients": [
+    "Bajra flour",
+    "Besan",
+    "Refined oil",
+    "Salt"
+   ],
+   "image": "/dishes/bajra-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH258",
+   "slug": "gf-bajra-paratha",
+   "name": "GF Bajra Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 48,
+   "mrp": 59,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 419,
+    "protein": 12.1,
+    "carbs": 61.2,
+    "fat": 13.5
+   },
+   "ingredients": [
+    "Bajra flour",
+    "Rice Flour",
+    "Salt",
+    "Refined oil"
+   ],
+   "image": "/dishes/gf-bajra-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH256",
+   "slug": "gf-potato-paratha",
+   "name": "GF Potato Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 61,
+   "mrp": 71,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 403,
+    "protein": 12.7,
+    "carbs": 88.2,
+    "fat": 10.2
+   },
+   "ingredients": [
+    "Potato",
+    "Salt",
+    "Refined oil",
+    "Ragi flour",
+    "Rice Flour"
+   ],
+   "image": "/dishes/gf-potato-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH252",
+   "slug": "ghee-chapati-2-pcs",
+   "name": "Ghee Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 32,
+   "mrp": 36,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 205,
+    "protein": 5.3,
+    "carbs": 32.1,
+    "fat": 5.8
+   },
+   "ingredients": [
+    "Whole Wheat Flour",
+    "Ghee"
+   ],
+   "image": "/dishes/ghee-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH246",
+   "slug": "gluten-free-coriander-leaves-chapati-2-pcs",
+   "name": "Gluten Free Coriander Leaves Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 32,
+   "mrp": 48,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 178,
+    "protein": 5.5,
+    "carbs": 37.5,
+    "fat": 0.8
+   },
+   "ingredients": [
+    "Rice Flour",
+    "Corriander leaves"
+   ],
+   "image": "/dishes/gluten-free-coriander-leaves-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH242",
+   "slug": "gluten-free-methi-missi-roti-2-pcs",
+   "name": "Gluten Free Methi Missi Roti (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 28,
+   "mrp": 40,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 310,
+    "protein": 12.6,
+    "carbs": 46.5,
+    "fat": 7.6
+   },
+   "ingredients": [
+    "Rice Flour",
+    "Kastori Methi"
+   ],
+   "image": "/dishes/gluten-free-methi-missi-roti-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH245",
+   "slug": "gluten-free-spinach-chapati-2-pcs",
+   "name": "Gluten Free Spinach Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 31,
+   "mrp": 48,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 202,
+    "protein": 7.6,
+    "carbs": 39.6,
+    "fat": 1.4
+   },
+   "ingredients": [
+    "Rice Flour",
+    "Corriander leaves"
+   ],
+   "image": "/dishes/gluten-free-spinach-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH243",
+   "slug": "gluten-free-vegetables-chapati-2-pcs",
+   "name": "Gluten Free Vegetables Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 28,
+   "mrp": 50,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Rice Flour",
+    "Chopped veggies"
+   ],
+   "image": "/dishes/gluten-free-vegetables-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH249",
+   "slug": "laccha-paratha",
+   "name": "Laccha Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 37,
+   "mrp": 49,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Maida",
+    "Salt",
+    "Water",
+    "Oil"
+   ],
+   "image": "/dishes/laccha-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH247",
+   "slug": "multigrain-gluten-free-vegetable-chapati-2-pcs",
+   "name": "Multigrain Gluten Free Vegetable Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 34,
+   "mrp": 40,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 242,
+    "protein": 10,
+    "carbs": 44,
+    "fat": 2.8
+   },
+   "ingredients": [
+    "Multi grain flour",
+    "Rice Flour",
+    "Capsicum",
+    "Carrot",
+    "Beans",
+    "Salt"
+   ],
+   "image": "/dishes/multigrain-gluten-free-vegetable-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH244",
+   "slug": "oats-chilla-with-vegetables-2-pcs",
+   "name": "Oats Chilla with Vegetables (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 45,
+   "mrp": 60,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 208,
+    "protein": 4.6,
+    "carbs": 29.3,
+    "fat": 8
+   },
+   "ingredients": [
+    "Moong dal",
+    "Oats",
+    "Chopped veggies",
+    "Salt"
+   ],
+   "image": "/dishes/oats-chilla-with-vegetables-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH251",
+   "slug": "plain-chapati-2-pcs",
+   "name": "Plain Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 26,
+   "mrp": 37,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 160,
+    "protein": 5.3,
+    "carbs": 32.1,
+    "fat": 0.8
+   },
+   "ingredients": [
+    "Whole Wheat Flour"
+   ],
+   "image": "/dishes/plain-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH250",
+   "slug": "plain-paratha",
+   "name": "Plain Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 31,
+   "mrp": 42,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 231,
+    "protein": 8,
+    "carbs": 58.5,
+    "fat": 4
+   },
+   "ingredients": [
+    "Whole Wheat Flour",
+    "Refined oil",
+    "Salt"
+   ],
+   "image": "/dishes/plain-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH304",
+   "slug": "plain-whole-wheat-paratha",
+   "name": "Plain Whole Wheat Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 37,
+   "mrp": 50,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Whole Wheat Flour",
+    "Water",
+    "Salt",
+    "Refined oil"
+   ],
+   "image": "/dishes/plain-whole-wheat-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH255",
+   "slug": "potato-paratha",
+   "name": "Potato Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 61,
+   "mrp": 71,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 377,
+    "protein": 12.3,
+    "carbs": 80.1,
+    "fat": 10.2
+   },
+   "ingredients": [
+    "Whole Wheat Flour",
+    "Potato",
+    "Salt",
+    "Refined oil"
+   ],
+   "image": "/dishes/potato-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH254",
+   "slug": "ragi-flour-chapati-2-pcs",
+   "name": "Ragi Flour Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 34,
+   "mrp": 40,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 184,
+    "protein": 3.9,
+    "carbs": 38.9,
+    "fat": 1.4
+   },
+   "ingredients": [
+    "Ragi flour",
+    "Besan",
+    "Salt",
+    "Refined oil"
+   ],
+   "image": "/dishes/ragi-flour-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH253",
+   "slug": "rice-flour-chapati-2-pcs",
+   "name": "Rice Flour Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 26,
+   "mrp": 31,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 174,
+    "protein": 3.4,
+    "carbs": 39.1,
+    "fat": 0.5
+   },
+   "ingredients": [
+    "Rice Flour",
+    "Salt",
+    "Hot water"
+   ],
+   "image": "/dishes/rice-flour-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH248",
+   "slug": "spinach-chapati-2-pcs",
+   "name": "Spinach Chapati (2 pcs)",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 31,
+   "mrp": 48,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 185,
+    "protein": 7.4,
+    "carbs": 34.1,
+    "fat": 1.4
+   },
+   "ingredients": [
+    "Whole Wheat Flour",
+    "Refined oil",
+    "Salt",
+    "Spinach"
+   ],
+   "image": "/dishes/spinach-chapati-2-pcs.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH241",
+   "slug": "vegetable-stuffed-paratha",
+   "name": "Vegetable Stuffed Paratha",
+   "category": "Breads",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 83,
+   "mrp": 100,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 319,
+    "protein": 13.2,
+    "carbs": 41.3,
+    "fat": 10.6
+   },
+   "ingredients": [
+    "Whole Wheat Flour",
+    "Chopped veggies",
+    "Refined oil",
+    "Salt"
+   ],
+   "image": "/dishes/vegetable-stuffed-paratha.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH280",
+   "slug": "chicken-tadka",
+   "name": "Chicken Tadka",
+   "category": "Indian Sides",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 168,
+   "mrp": 184,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 229,
+    "protein": 15.6,
+    "carbs": 21.9,
+    "fat": 8.3
+   },
+   "ingredients": [
+    "Chicken",
+    "Tadka Daal"
+   ],
+   "image": "/dishes/chicken-tadka.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH286",
+   "slug": "egg-curry",
+   "name": "Egg Curry",
+   "category": "Indian Sides",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 124,
+   "mrp": 140,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 131,
+    "protein": 7.1,
+    "carbs": 3.8,
+    "fat": 9.6
+   },
+   "ingredients": [
+    "Egg",
+    "Potato"
+   ],
+   "image": "/dishes/egg-curry.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH279",
+   "slug": "egg-tadka",
+   "name": "Egg Tadka",
+   "category": "Indian Sides",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 136,
+   "mrp": 150,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 213,
+    "protein": 17.3,
+    "carbs": 21.9,
+    "fat": 5.7
+   },
+   "ingredients": [
+    "Egg",
+    "Tadka Daal"
+   ],
+   "image": "/dishes/egg-tadka.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH281",
+   "slug": "egg-white-chicken-tadka",
+   "name": "Egg White Chicken Tadka",
+   "category": "Indian Sides",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 193,
+   "mrp": 209,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 263,
+    "protein": 23.8,
+    "carbs": 21.9,
+    "fat": 8.4
+   },
+   "ingredients": [
+    "Egg White",
+    "Chicken",
+    "Tadka Daal"
+   ],
+   "image": "/dishes/egg-white-chicken-tadka.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH284",
+   "slug": "fish-jeera-jhol-rohu",
+   "name": "Fish Jeera Jhol (Rohu)",
+   "category": "Indian Sides",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 143,
+   "mrp": 159,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Rohu Fish",
+    "Potato"
+   ],
+   "image": "/dishes/fish-jeera-jhol-rohu.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH287",
+   "slug": "ghee-mixed-veg-dal",
+   "name": "Ghee Mixed Veg Dal",
+   "category": "Indian Sides",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 95,
+   "mrp": 111,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 209,
+    "protein": 8.7,
+    "carbs": 19.3,
+    "fat": 10.6
+   },
+   "ingredients": [
+    "Carrot",
+    "Beans",
+    "Green peas",
+    "Moong dal",
+    "Ghee"
+   ],
+   "image": "/dishes/ghee-mixed-veg-dal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH288",
+   "slug": "mix-veg-dry",
+   "name": "Mix Veg Dry",
+   "category": "Indian Sides",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 70,
+   "mrp": 86,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 163,
+    "protein": 3.3,
+    "carbs": 12.9,
+    "fat": 10.5
+   },
+   "ingredients": [
+    "Carrot",
+    "Capsicum",
+    "Beans",
+    "Cauliflower",
+    "Potato",
+    "Onion",
+    "Refined oil"
+   ],
+   "image": "/dishes/mix-veg-dry.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH283",
+   "slug": "mixed-veg-dal",
+   "name": "Mixed Veg Dal",
+   "category": "Indian Sides",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 83,
+   "mrp": 99,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 164,
+    "protein": 8.7,
+    "carbs": 19.5,
+    "fat": 5.6
+   },
+   "ingredients": [
+    "Carrot",
+    "Beans",
+    "Green peas",
+    "Moong dal",
+    "Refined oil"
+   ],
+   "image": "/dishes/mixed-veg-dal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH282",
+   "slug": "moong-dal-with-bottle-gourd",
+   "name": "Moong Dal with Bottle Gourd",
+   "category": "Indian Sides",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 80,
+   "mrp": 96,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 164,
+    "protein": 7.8,
+    "carbs": 20.7,
+    "fat": 5.6
+   },
+   "ingredients": [
+    "Bottle gourd",
+    "Moong dal",
+    "Ghee"
+   ],
+   "image": "/dishes/moong-dal-with-bottle-gourd.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH278",
+   "slug": "paneer-tadka",
+   "name": "Paneer Tadka",
+   "category": "Indian Sides",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 174,
+   "mrp": 190,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 221,
+    "protein": 12.9,
+    "carbs": 24.4,
+    "fat": 7.6
+   },
+   "ingredients": [
+    "Paneer",
+    "Tadka Daal"
+   ],
+   "image": "/dishes/paneer-tadka.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH277",
+   "slug": "veg-tadka",
+   "name": "Veg Tadka",
+   "category": "Indian Sides",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 111,
+   "mrp": 127,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 169,
+    "protein": 9.1,
+    "carbs": 21.9,
+    "fat": 4.6
+   },
+   "ingredients": [
+    "Tadka Daal"
+   ],
+   "image": "/dishes/veg-tadka.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH261",
+   "slug": "chilli-chicken",
+   "name": "Chilli Chicken",
+   "category": "Indo-Chinese",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 278,
+   "mrp": 294,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 382,
+    "protein": 22.2,
+    "carbs": 11,
+    "fat": 27.9
+   },
+   "ingredients": [
+    "Chicken (boneless)",
+    "Capsicum",
+    "Onion"
+   ],
+   "image": "/dishes/chilli-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH264",
+   "slug": "chilli-mushroom",
+   "name": "Chilli Mushroom",
+   "category": "Indo-Chinese",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 262,
+   "mrp": 278,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Mushroom",
+    "Onion",
+    "Capsicum"
+   ],
+   "image": "/dishes/chilli-mushroom.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH266",
+   "slug": "chilli-paneer",
+   "name": "Chilli Paneer",
+   "category": "Indo-Chinese",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 278,
+   "mrp": 294,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 377,
+    "protein": 15.2,
+    "carbs": 22.3,
+    "fat": 25.6
+   },
+   "ingredients": [
+    "Paneer",
+    "Onion",
+    "Capsicum"
+   ],
+   "image": "/dishes/chilli-paneer.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH260",
+   "slug": "lemon-garlic-chicken",
+   "name": "Lemon Garlic Chicken",
+   "category": "Indo-Chinese",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 271,
+   "mrp": 287,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken"
+   ],
+   "image": "/dishes/lemon-garlic-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH265",
+   "slug": "pepper-mushroom",
+   "name": "Pepper Mushroom",
+   "category": "Indo-Chinese",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 246,
+   "mrp": 262,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Mushroom",
+    "Capsicum"
+   ],
+   "image": "/dishes/pepper-mushroom.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH263",
+   "slug": "pepper-paneer",
+   "name": "Pepper Paneer",
+   "category": "Indo-Chinese",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 278,
+   "mrp": 294,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Paneer",
+    "Capsicum"
+   ],
+   "image": "/dishes/pepper-paneer.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH236",
+   "slug": "chicken-chowmein",
+   "name": "Chicken Chowmein",
+   "category": "Noodles",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 231,
+   "mrp": 247,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken"
+   ],
+   "image": "/dishes/chicken-chowmein.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH238",
+   "slug": "egg-chicken-chowmein",
+   "name": "Egg Chicken Chowmein",
+   "category": "Noodles",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 256,
+   "mrp": 272,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Raw Noodles",
+    "Chicken (boneless)",
+    "Capsicum",
+    "Carrot",
+    "Cabbage",
+    "Onion",
+    "Egg"
+   ],
+   "image": "/dishes/egg-chicken-chowmein.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH237",
+   "slug": "egg-chowmein",
+   "name": "Egg Chowmein",
+   "category": "Noodles",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 168,
+   "mrp": 184,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Egg",
+    "Capsicum",
+    "Raw Noodles"
+   ],
+   "image": "/dishes/egg-chowmein.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH239",
+   "slug": "mixed-chowmein",
+   "name": "Mixed Chowmein",
+   "category": "Noodles",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 293,
+   "mrp": 309,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chopped veggies",
+    "Raw Noodles",
+    "Small Prawn",
+    "Chicken",
+    "Egg"
+   ],
+   "image": "/dishes/mixed-chowmein.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH234",
+   "slug": "pink-sauce-whole-wheat-noodles-chicken",
+   "name": "Pink Sauce Whole Wheat Noodles - Chicken",
+   "category": "Noodles",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 253,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/pink-sauce-whole-wheat-noodles-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH233",
+   "slug": "pink-sauce-whole-wheat-noodles-egg",
+   "name": "Pink Sauce Whole Wheat Noodles - Egg",
+   "category": "Noodles",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 180,
+   "mrp": 196,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/pink-sauce-whole-wheat-noodles-egg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH235",
+   "slug": "pink-sauce-whole-wheat-noodles-egg-chicken",
+   "name": "Pink Sauce Whole Wheat Noodles - Egg Chicken",
+   "category": "Noodles",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 278,
+   "mrp": 294,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/pink-sauce-whole-wheat-noodles-egg-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH232",
+   "slug": "pink-sauce-whole-wheat-noodles-veg",
+   "name": "Pink Sauce Whole Wheat Noodles - Veg",
+   "category": "Noodles",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 174,
+   "mrp": 190,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/pink-sauce-whole-wheat-noodles-veg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH240",
+   "slug": "veg-chowmein",
+   "name": "Veg Chowmein",
+   "category": "Noodles",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 143,
+   "mrp": 159,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chopped veggies",
+    "Raw Noodles"
+   ],
+   "image": "/dishes/veg-chowmein.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH225",
+   "slug": "white-sauce-whole-wheat-noodles-egg",
+   "name": "White Sauce Whole Wheat Noodles - Egg",
+   "category": "Noodles",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 180,
+   "mrp": 206,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/white-sauce-whole-wheat-noodles-egg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH229",
+   "slug": "white-sauce-whole-wheat-noodles-egg-diabetic",
+   "name": "White Sauce Whole Wheat Noodles - Egg (Diabetic)",
+   "category": "Noodles",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 190,
+   "mrp": 206,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/white-sauce-whole-wheat-noodles-egg-diabetic.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH231",
+   "slug": "white-sauce-whole-wheat-noodles-egg-chicken-diabetic",
+   "name": "White Sauce Whole Wheat Noodles - Egg Chicken (Diabetic)",
+   "category": "Noodles",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 287,
+   "mrp": 303,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/white-sauce-whole-wheat-noodles-egg-chicken-diabetic.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH224",
+   "slug": "white-sauce-whole-wheat-noodles-veg",
+   "name": "White Sauce Whole Wheat Noodles - Veg",
+   "category": "Noodles",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 174,
+   "mrp": 199,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/white-sauce-whole-wheat-noodles-veg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH228",
+   "slug": "white-sauce-whole-wheat-noodles-veg-diabetic",
+   "name": "White Sauce Whole Wheat Noodles - Veg (Diabetic)",
+   "category": "Noodles",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 183,
+   "mrp": 199,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/white-sauce-whole-wheat-noodles-veg-diabetic.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH212",
+   "slug": "pasta-alfredo-with-chicken",
+   "name": "Pasta Alfredo with Chicken",
+   "category": "Pasta",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 297,
+   "mrp": 313,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/pasta-alfredo-with-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH213",
+   "slug": "pasta-alfredo-with-vegetable",
+   "name": "Pasta Alfredo with Vegetable",
+   "category": "Pasta",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 249,
+   "mrp": 265,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Raw Vegetables",
+    "Pasta",
+    "Olives"
+   ],
+   "image": "/dishes/pasta-alfredo-with-vegetable.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH214",
+   "slug": "pasta-arrabiata-chicken",
+   "name": "Pasta Arrabiata Chicken",
+   "category": "Pasta",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 278,
+   "mrp": 294,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken",
+    "Capsicum",
+    "Pasta"
+   ],
+   "image": "/dishes/pasta-arrabiata-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH215",
+   "slug": "pasta-arrabiata-vegetable",
+   "name": "Pasta Arrabiata Vegetable",
+   "category": "Pasta",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 243,
+   "mrp": 259,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Olives",
+    "Pasta",
+    "Chopped veggies"
+   ],
+   "image": "/dishes/pasta-arrabiata-vegetable.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH307",
+   "slug": "rice-paper-pockets-chicken",
+   "name": "Rice Paper Pockets Chicken",
+   "category": "Pocket",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 258,
+   "mrp": 274,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 360,
+    "protein": 27,
+    "carbs": 34.5,
+    "fat": 12.1
+   },
+   "ingredients": [
+    "Julienne Mix Vegetables",
+    "Rice Paper",
+    "Chicken (boneless)"
+   ],
+   "image": "/dishes/rice-paper-pockets-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH308",
+   "slug": "rice-paper-pockets-shrimp",
+   "name": "Rice Paper Pockets Shrimp",
+   "category": "Pocket",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 264,
+   "mrp": 280,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 277,
+    "protein": 20.9,
+    "carbs": 34.5,
+    "fat": 4.1
+   },
+   "ingredients": [
+    "Rice Paper",
+    "Shrimp",
+    "Julienne Mix Vegetables"
+   ],
+   "image": "/dishes/rice-paper-pockets-shrimp.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH306",
+   "slug": "rice-paper-pockets-veg",
+   "name": "Rice Paper Pockets Veg",
+   "category": "Pocket",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 283,
+   "mrp": 299,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 501,
+    "protein": 27.8,
+    "carbs": 49.4,
+    "fat": 20.9
+   },
+   "ingredients": [
+    "Paneer",
+    "Rice Paper",
+    "Julienne Mix Vegetables"
+   ],
+   "image": "/dishes/rice-paper-pockets-veg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH305",
+   "slug": "rice-paper-pockets-vegan",
+   "name": "Rice Paper Pockets Vegan",
+   "category": "Pocket",
+   "diet": "vegan",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 242,
+   "mrp": 258,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 415,
+    "protein": 27.4,
+    "carbs": 54.2,
+    "fat": 8.5
+   },
+   "ingredients": [
+    "Tofu",
+    "Julienne Mix Vegetables",
+    "Rice Paper"
+   ],
+   "image": "/dishes/rice-paper-pockets-vegan.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH183",
+   "slug": "chicken-ramen-bowl-classic",
+   "name": "Chicken Ramen Bowl (Classic)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 271,
+   "mrp": 299,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 205,
+    "protein": 15.5,
+    "carbs": 22.6,
+    "fat": 5.4
+   },
+   "ingredients": [],
+   "image": "/dishes/chicken-ramen-bowl-classic.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH184",
+   "slug": "chicken-ramen-bowl-creamy",
+   "name": "Chicken Ramen Bowl (Creamy)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 271,
+   "mrp": 299,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 222,
+    "protein": 17,
+    "carbs": 22.5,
+    "fat": 6.9,
+    "fiber": 2
+   },
+   "ingredients": [],
+   "image": "/dishes/chicken-ramen-bowl-creamy.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH179",
+   "slug": "egg-chicken-ramen-bowl-classic",
+   "name": "Egg Chicken Ramen Bowl (Classic)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 297,
+   "mrp": 329,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 366,
+    "protein": 25.2,
+    "carbs": 40.6,
+    "fat": 10.3,
+    "fiber": 3
+   },
+   "ingredients": [],
+   "image": "/dishes/egg-chicken-ramen-bowl-classic.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH180",
+   "slug": "egg-chicken-ramen-bowl-lemon-ginger",
+   "name": "Egg Chicken Ramen Bowl (Lemon Ginger)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 297,
+   "mrp": 329,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 427,
+    "protein": 29,
+    "carbs": 50.1,
+    "fat": 10.9,
+    "fiber": 3
+   },
+   "ingredients": [],
+   "image": "/dishes/egg-chicken-ramen-bowl-lemon-ginger.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH197",
+   "slug": "gf-chicken-ramen-bowl-classic",
+   "name": "GF Chicken Ramen Bowl (Classic)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 265,
+   "mrp": 299,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 197,
+    "protein": 13,
+    "carbs": 26.6,
+    "fat": 5.4
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Chicken (boneless)",
+    "Julienne Mix Vegetables"
+   ],
+   "image": "/dishes/gf-chicken-ramen-bowl-classic.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH201",
+   "slug": "gf-chicken-ramen-bowl-creamy",
+   "name": "GF Chicken Ramen Bowl (Creamy)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 265,
+   "mrp": 299,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 214,
+    "protein": 14.5,
+    "carbs": 26.5,
+    "fat": 6.9
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Chicken (boneless)",
+    "Julienne Mix Vegetables"
+   ],
+   "image": "/dishes/gf-chicken-ramen-bowl-creamy.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH199",
+   "slug": "gf-chicken-ramen-bowl-lemon-ginger",
+   "name": "GF Chicken Ramen Bowl (Lemon Ginger)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 265,
+   "mrp": 299,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 257,
+    "protein": 16.9,
+    "carbs": 36.1,
+    "fat": 6.1
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Chicken (boneless)",
+    "Julienne Mix Vegetables"
+   ],
+   "image": "/dishes/gf-chicken-ramen-bowl-lemon-ginger.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH198",
+   "slug": "gf-egg-chicken-ramen-bowl-classic",
+   "name": "GF Egg Chicken Ramen Bowl (Classic)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 290,
+   "mrp": 329,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 358,
+    "protein": 22.7,
+    "carbs": 44.6,
+    "fat": 10.3
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Julienne Mix Vegetables",
+    "Boiled Egg",
+    "Chicken (boneless)"
+   ],
+   "image": "/dishes/gf-egg-chicken-ramen-bowl-classic.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH202",
+   "slug": "gf-egg-chicken-ramen-bowl-creamy",
+   "name": "GF Egg Chicken Ramen Bowl (Creamy)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 290,
+   "mrp": 329,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 375,
+    "protein": 24.2,
+    "carbs": 44.5,
+    "fat": 11.7
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Julienne Mix Vegetables",
+    "Chicken (boneless)",
+    "Boiled Egg"
+   ],
+   "image": "/dishes/gf-egg-chicken-ramen-bowl-creamy.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH200",
+   "slug": "gf-egg-chicken-ramen-bowl-lemon-ginger",
+   "name": "GF Egg Chicken Ramen Bowl (Lemon Ginger)",
+   "category": "Ramen",
+   "diet": "non-veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 290,
+   "mrp": 329,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 419,
+    "protein": 26.5,
+    "carbs": 54.1,
+    "fat": 10.9
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Julienne Mix Vegetables",
+    "Chicken (boneless)",
+    "Boiled Egg"
+   ],
+   "image": "/dishes/gf-egg-chicken-ramen-bowl-lemon-ginger.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH192",
+   "slug": "gf-vegan-ramen-bowl-earthy",
+   "name": "GF Vegan Ramen Bowl (Earthy)",
+   "category": "Ramen",
+   "diet": "vegan",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 246,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 215,
+    "protein": 13.8,
+    "carbs": 35.3,
+    "fat": 3.5
+   },
+   "ingredients": [],
+   "image": "/dishes/gf-vegan-ramen-bowl-earthy.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH191",
+   "slug": "gf-vegan-ramen-bowl-power-packed",
+   "name": "GF Vegan Ramen Bowl (Power Packed)",
+   "category": "Ramen",
+   "diet": "vegan",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 246,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 247,
+    "protein": 16.1,
+    "carbs": 39.9,
+    "fat": 3.6
+   },
+   "ingredients": [],
+   "image": "/dishes/gf-vegan-ramen-bowl-power-packed.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH190",
+   "slug": "gf-vegan-ramen-bowl-refreshing",
+   "name": "GF Vegan Ramen Bowl (Refreshing)",
+   "category": "Ramen",
+   "diet": "vegan",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 234,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 209,
+    "protein": 12.3,
+    "carbs": 34.9,
+    "fat": 3.3
+   },
+   "ingredients": [],
+   "image": "/dishes/gf-vegan-ramen-bowl-refreshing.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH196",
+   "slug": "gf-vegetarian-ramen-bowl-earthy",
+   "name": "GF Vegetarian Ramen Bowl (Earthy)",
+   "category": "Ramen",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 209,
+   "mrp": 225,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 265,
+    "protein": 13.3,
+    "carbs": 36.3,
+    "fat": 8.8
+   },
+   "ingredients": [
+    "Julienne Mix Vegetables",
+    "Raw Noodles",
+    "Tofu"
+   ],
+   "image": "/dishes/gf-vegetarian-ramen-bowl-earthy.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH195",
+   "slug": "gf-vegetarian-ramen-bowl-power-packed",
+   "name": "GF Vegetarian Ramen Bowl (Power Packed)",
+   "category": "Ramen",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 196,
+   "mrp": 212,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 298,
+    "protein": 15.6,
+    "carbs": 41,
+    "fat": 9
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Julienne Mix Vegetables",
+    "Tofu"
+   ],
+   "image": "/dishes/gf-vegetarian-ramen-bowl-power-packed.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH194",
+   "slug": "gf-vegetarian-ramen-bowl-refreshing",
+   "name": "GF Vegetarian Ramen Bowl (Refreshing)",
+   "category": "Ramen",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 177,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 260,
+    "protein": 11.8,
+    "carbs": 36,
+    "fat": 8.7
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Julienne Mix Vegetables",
+    "Tofu",
+    "Sweet corn"
+   ],
+   "image": "/dishes/gf-vegetarian-ramen-bowl-refreshing.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH187",
+   "slug": "vegan-ramen-bowl-earthy",
+   "name": "Vegan Ramen Bowl (Earthy)",
+   "category": "Ramen",
+   "diet": "vegan",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 253,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 223,
+    "protein": 16.3,
+    "carbs": 31.3,
+    "fat": 3.5,
+    "fiber": 5
+   },
+   "ingredients": [],
+   "image": "/dishes/vegan-ramen-bowl-earthy.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH186",
+   "slug": "vegan-ramen-bowl-power-packed",
+   "name": "Vegan Ramen Bowl (Power Packed)",
+   "category": "Ramen",
+   "diet": "vegan",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 253,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 255,
+    "protein": 18.6,
+    "carbs": 35.9,
+    "fat": 3.6,
+    "fiber": 6
+   },
+   "ingredients": [],
+   "image": "/dishes/vegan-ramen-bowl-power-packed.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH185",
+   "slug": "vegan-ramen-bowl-refreshing",
+   "name": "Vegan Ramen Bowl (Refreshing)",
+   "category": "Ramen",
+   "diet": "vegan",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 209,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 217,
+    "protein": 14.8,
+    "carbs": 30.9,
+    "fat": 3.3,
+    "fiber": 5
+   },
+   "ingredients": [],
+   "image": "/dishes/vegan-ramen-bowl-refreshing.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH189",
+   "slug": "vegetarian-ramen-bowl-earthy",
+   "name": "Vegetarian Ramen Bowl (Earthy)",
+   "category": "Ramen",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 215,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 273,
+    "protein": 15.8,
+    "carbs": 32.3,
+    "fat": 8.8,
+    "fiber": 5
+   },
+   "ingredients": [],
+   "image": "/dishes/vegetarian-ramen-bowl-earthy.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH188",
+   "slug": "vegetarian-ramen-bowl-power-packed",
+   "name": "Vegetarian Ramen Bowl (Power Packed)",
+   "category": "Ramen",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 202,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 306,
+    "protein": 18.1,
+    "carbs": 37,
+    "fat": 9,
+    "fiber": 5
+   },
+   "ingredients": [],
+   "image": "/dishes/vegetarian-ramen-bowl-power-packed.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH193",
+   "slug": "vegetarian-ramen-bowl-refreshing",
+   "name": "Vegetarian Ramen Bowl (Refreshing)",
+   "category": "Ramen",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 183,
+   "mrp": 269,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 268,
+    "protein": 14.3,
+    "carbs": 32,
+    "fat": 8.7
+   },
+   "ingredients": [
+    "Raw Noodles",
+    "Julienne Mix Vegetables",
+    "Paneer"
+   ],
+   "image": "/dishes/vegetarian-ramen-bowl-refreshing.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH222",
+   "slug": "aloo-biriyani",
+   "name": "Aloo Biriyani",
+   "category": "Rice & Biriyani",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks",
+    "updatedBy"
+   ],
+   "price": 139,
+   "mrp": 159,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Aloo"
+   ],
+   "image": "/dishes/aloo-biriyani.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH173",
+   "slug": "chicken-biryani-raita",
+   "name": "Chicken Biryani + Raita",
+   "category": "Rice & Biriyani",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks",
+    "updatedBy"
+   ],
+   "price": 227,
+   "mrp": 270,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken",
+    "Aloo"
+   ],
+   "image": "/dishes/chicken-biryani-raita.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH310",
+   "slug": "egg-white-fried-rice",
+   "name": "Egg White Fried Rice",
+   "category": "Rice & Biriyani",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 155,
+   "mrp": 189,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 254,
+    "protein": 9,
+    "carbs": 42.3,
+    "fat": 5.7
+   },
+   "ingredients": [
+    "Rice",
+    "Chopped veggies",
+    "Egg White"
+   ],
+   "image": "/dishes/egg-white-fried-rice.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH172",
+   "slug": "fitkhao-special-chicken-biriyani-raita",
+   "name": "Fitkhao Special Chicken Biriyani + Raita",
+   "category": "Rice & Biriyani",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks",
+    "updatedBy"
+   ],
+   "price": 315,
+   "mrp": 390,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken",
+    "Aloo",
+    "Boiled Egg"
+   ],
+   "image": "/dishes/fitkhao-special-chicken-biriyani-raita.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH177",
+   "slug": "jeera-rice",
+   "name": "Jeera Rice",
+   "category": "Rice & Biriyani",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 101,
+   "mrp": 119,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 200,
+    "protein": 4,
+    "carbs": 42,
+    "fat": 3
+   },
+   "ingredients": [
+    "Rice",
+    "Jeera",
+    "Butter"
+   ],
+   "image": "/dishes/jeera-rice.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH174",
+   "slug": "mixed-fried-rice",
+   "name": "Mixed Fried Rice",
+   "category": "Rice & Biriyani",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks",
+    "updatedBy"
+   ],
+   "price": 253,
+   "mrp": 300,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 420,
+    "protein": 18,
+    "carbs": 55,
+    "fat": 14
+   },
+   "ingredients": [
+    "Rice",
+    "Chicken (boneless)",
+    "Shrimp",
+    "Egg",
+    "Raw Vegetables"
+   ],
+   "image": "/dishes/mixed-fried-rice.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH223",
+   "slug": "pish-pash",
+   "name": "Pish Pash",
+   "category": "Rice & Biriyani",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 231,
+   "mrp": 259,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 431,
+    "protein": 20.5,
+    "carbs": 43.7,
+    "fat": 14.7
+   },
+   "ingredients": [
+    "Rice",
+    "Chicken (with Bone)",
+    "Chopped veggies"
+   ],
+   "image": "/dishes/pish-pash.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH178",
+   "slug": "plain-basmati-rice-150-gm",
+   "name": "Plain Basmati Rice (150 Gm)",
+   "category": "Rice & Biriyani",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 72,
+   "mrp": 115,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 190,
+    "protein": 4,
+    "carbs": 46,
+    "fat": 0.5
+   },
+   "ingredients": [
+    "Rice"
+   ],
+   "image": "/dishes/plain-basmati-rice-150-gm.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH175",
+   "slug": "veg-fried-rice",
+   "name": "Veg Fried Rice",
+   "category": "Rice & Biriyani",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 130,
+   "mrp": 159,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 198,
+    "protein": 5,
+    "carbs": 42.3,
+    "fat": 5.6,
+    "fiber": 3
+   },
+   "ingredients": [
+    "Rice",
+    "Raw Vegetables"
+   ],
+   "image": "/dishes/veg-fried-rice.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH176",
+   "slug": "veg-pulao-with-ghee",
+   "name": "Veg Pulao with Ghee",
+   "category": "Rice & Biriyani",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 161,
+   "mrp": 180,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 353,
+    "protein": 6.5,
+    "carbs": 54.5,
+    "fat": 11.5,
+    "fiber": 2
+   },
+   "ingredients": [
+    "Rice",
+    "Raw Vegetables",
+    "Ghee"
+   ],
+   "image": "/dishes/veg-pulao-with-ghee.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH309",
+   "slug": "veg-pulao-without-ghee",
+   "name": "Veg Pulao Without Ghee",
+   "category": "Rice & Biriyani",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 149,
+   "mrp": 170,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 278,
+    "protein": 6.1,
+    "carbs": 49.7,
+    "fat": 5.6
+   },
+   "ingredients": [
+    "Rice",
+    "Raw Vegetables"
+   ],
+   "image": "/dishes/veg-pulao-without-ghee.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH169",
+   "slug": "absolute-protein-salad-non-veg",
+   "name": "Absolute Protein Salad (Non-veg)",
+   "category": "Salad",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 325,
+   "mrp": 349,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 380,
+    "protein": 36,
+    "carbs": 22,
+    "fat": 16
+   },
+   "ingredients": [
+    "Chicken",
+    "Boiled Egg"
+   ],
+   "image": "/dishes/absolute-protein-salad-non-veg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH170",
+   "slug": "absolute-protein-salad-veg",
+   "name": "Absolute Protein Salad (veg)",
+   "category": "Salad",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 300,
+   "mrp": 316,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 326,
+    "protein": 22,
+    "carbs": 24.2,
+    "fat": 15.6,
+    "fiber": 8
+   },
+   "ingredients": [
+    "Carrot",
+    "Cucumber",
+    "Capsicum",
+    "Onion",
+    "Lettuce",
+    "Paneer",
+    "Gran Sprout",
+    "Black Thick Theas Sprout"
+   ],
+   "image": "/dishes/absolute-protein-salad-veg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH168",
+   "slug": "chicken-caesar-salad",
+   "name": "Chicken Caesar Salad",
+   "category": "Salad",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 316,
+   "mrp": 339,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 420,
+    "protein": 32,
+    "carbs": 18,
+    "fat": 26
+   },
+   "ingredients": [
+    "Ice Perk Lettuce",
+    "Chicken",
+    "Black Olives",
+    "Onion",
+    "Bread Crtool",
+    "Garlic",
+    "Ceaser Dressing"
+   ],
+   "image": "/dishes/chicken-caesar-salad.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH292",
+   "slug": "diced-chicken-salad",
+   "name": "Diced Chicken Salad",
+   "category": "Salad",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 300,
+   "mrp": 339,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 253,
+    "protein": 28.8,
+    "carbs": 8.6,
+    "fat": 11.5
+   },
+   "ingredients": [],
+   "image": "/dishes/diced-chicken-salad.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH293",
+   "slug": "grilled-chicken-salad",
+   "name": "Grilled Chicken Salad",
+   "category": "Salad",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 300,
+   "mrp": 339,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 275,
+    "protein": 28.8,
+    "carbs": 8.6,
+    "fat": 14
+   },
+   "ingredients": [],
+   "image": "/dishes/grilled-chicken-salad.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH290",
+   "slug": "high-protein-vegan-salad",
+   "name": "High Protein Vegan Salad",
+   "category": "Salad",
+   "diet": "vegan",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 253,
+   "mrp": 316,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 208,
+    "protein": 18.6,
+    "carbs": 18.7,
+    "fat": 5.8
+   },
+   "ingredients": [],
+   "image": "/dishes/high-protein-vegan-salad.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH291",
+   "slug": "shredded-chicken-salad",
+   "name": "Shredded Chicken Salad",
+   "category": "Salad",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 300,
+   "mrp": 339,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 219,
+    "protein": 24.4,
+    "carbs": 8.6,
+    "fat": 9.7
+   },
+   "ingredients": [],
+   "image": "/dishes/shredded-chicken-salad.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH289",
+   "slug": "sprouted-gram-and-sweet-corn-salad",
+   "name": "Sprouted Gram & Sweet Corn Salad",
+   "category": "Salad",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 105,
+   "mrp": 141,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 127,
+    "protein": 4.7,
+    "carbs": 13.6,
+    "fat": 5.5
+   },
+   "ingredients": [],
+   "image": "/dishes/sprouted-gram-and-sweet-corn-salad.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH296",
+   "slug": "sprouted-gram-salad",
+   "name": "Sprouted Gram Salad",
+   "category": "Salad",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 105,
+   "mrp": 129,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 135,
+    "protein": 6.3,
+    "carbs": 14.4,
+    "fat": 5.5
+   },
+   "ingredients": [
+    "Green Sprout",
+    "Cucumber",
+    "Tomato",
+    "Onion"
+   ],
+   "image": "/dishes/sprouted-gram-salad.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH171",
+   "slug": "veg-salad-lite",
+   "name": "Veg Salad Lite",
+   "category": "Salad",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 284,
+   "mrp": 316,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 157,
+    "protein": 9.9,
+    "carbs": 25.6,
+    "fat": 1.1,
+    "fiber": 6
+   },
+   "ingredients": [],
+   "image": "/dishes/veg-salad-lite.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH273",
+   "slug": "butter-egg-cheese-sandwich-cheat-meal",
+   "name": "Butter Egg Cheese Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 158,
+   "mrp": 174,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 241,
+    "protein": 13.8,
+    "carbs": 9.7,
+    "fat": 16.2
+   },
+   "ingredients": [
+    "Wheat bread",
+    "Boiled Egg",
+    "Onion",
+    "Corriander leaves",
+    "Green Chilli",
+    "Butter",
+    "Cheese Slice"
+   ],
+   "image": "/dishes/butter-egg-cheese-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH274",
+   "slug": "butter-toasted-chicken-sandwich-cheat-meal",
+   "name": "Butter Toasted Chicken Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 146,
+   "mrp": 162,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 213,
+    "protein": 10.7,
+    "carbs": 11.5,
+    "fat": 13.7
+   },
+   "ingredients": [
+    "Toasted bread",
+    "Butter"
+   ],
+   "image": "/dishes/butter-toasted-chicken-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH270",
+   "slug": "butter-toasted-egg-sandwich-cheat-meal",
+   "name": "Butter Toasted Egg Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 95,
+   "mrp": 111,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 230,
+    "protein": 10.8,
+    "carbs": 11.5,
+    "fat": 15.6
+   },
+   "ingredients": [
+    "Toasted bread"
+   ],
+   "image": "/dishes/butter-toasted-egg-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH267",
+   "slug": "butter-toasted-veg-sandwich-cheat-meal",
+   "name": "Butter Toasted Veg Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 98,
+   "mrp": 114,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 181,
+    "protein": 4.7,
+    "carbs": 14.8,
+    "fat": 11.2
+   },
+   "ingredients": [
+    "Toasted bread"
+   ],
+   "image": "/dishes/butter-toasted-veg-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH276",
+   "slug": "chicken-cheese-sandwich-cheat-meal",
+   "name": "Chicken Cheese Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 202,
+   "mrp": 218,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 254,
+    "protein": 15.7,
+    "carbs": 11.9,
+    "fat": 15.9
+   },
+   "ingredients": [
+    "Wheat bread",
+    "Chicken (boneless)",
+    "Onion",
+    "Green Chilli",
+    "Corriander leaves",
+    "Cheese Slice"
+   ],
+   "image": "/dishes/chicken-cheese-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH275",
+   "slug": "chicken-sandwich-cheat-meal",
+   "name": "Chicken Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 139,
+   "mrp": 179,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 113,
+    "protein": 8.9,
+    "carbs": 9.5,
+    "fat": 4.2
+   },
+   "ingredients": [
+    "Chicken (boneless)",
+    "Wheat bread",
+    "Onion",
+    "Corriander leaves",
+    "Green Chilli"
+   ],
+   "image": "/dishes/chicken-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH272",
+   "slug": "double-egg-white-sandwich-cheat-meal",
+   "name": "Double Egg White Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 120,
+   "mrp": 136,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 124,
+    "protein": 12.3,
+    "carbs": 11.5,
+    "fat": 3.1
+   },
+   "ingredients": [
+    "Wheat bread",
+    "Egg White"
+   ],
+   "image": "/dishes/double-egg-white-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH271",
+   "slug": "egg-white-sandwich-cheat-meal",
+   "name": "Egg White Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "egg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 95,
+   "mrp": 111,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 107,
+    "protein": 8.2,
+    "carbs": 11.5,
+    "fat": 3
+   },
+   "ingredients": [
+    "Wheat bread",
+    "Egg White"
+   ],
+   "image": "/dishes/egg-white-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH269",
+   "slug": "veg-cheese-sandwich-cheat-meal",
+   "name": "Veg Cheese Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 155,
+   "mrp": 171,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 155,
+    "protein": 7.7,
+    "carbs": 13,
+    "fat": 7.8
+   },
+   "ingredients": [
+    "Wheat bread",
+    "Cucumber",
+    "Tomato",
+    "Onion",
+    "Cheese Slice",
+    "Chat Masala"
+   ],
+   "image": "/dishes/veg-cheese-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH268",
+   "slug": "veg-sandwich-cheat-meal",
+   "name": "Veg Sandwich (Cheat Meal)",
+   "category": "Sandwich",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": true,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 92,
+   "mrp": 108,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 108,
+    "protein": 4.7,
+    "carbs": 14.8,
+    "fat": 3.1
+   },
+   "ingredients": [
+    "Wheat bread"
+   ],
+   "image": "/dishes/veg-sandwich-cheat-meal.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH220",
+   "slug": "chicken-omelette",
+   "name": "Chicken Omelette",
+   "category": "Snacks",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 168,
+   "mrp": 184,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Egg",
+    "Chicken (boneless)",
+    "Cream Sauce"
+   ],
+   "image": "/dishes/chicken-omelette.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH216",
+   "slug": "chicken-steak-with-mushroom-sauce",
+   "name": "Chicken Steak with Mushroom Sauce",
+   "category": "Snacks",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 299,
+   "mrp": 315,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken (Breast)",
+    "Mushroom",
+    "Raw Vegetables",
+    "Fresh Cream",
+    "Amul Taza Milk",
+    "Broccoli",
+    "Carrot",
+    "Couli flower beans",
+    "Smash Potato",
+    "Butter"
+   ],
+   "image": "/dishes/chicken-steak-with-mushroom-sauce.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH217",
+   "slug": "chinese-chop-suey-with-chicken",
+   "name": "Chinese Chop Suey with Chicken",
+   "category": "Snacks",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 234,
+   "mrp": 250,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken",
+    "Fry Egg"
+   ],
+   "image": "/dishes/chinese-chop-suey-with-chicken.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH218",
+   "slug": "chinese-chop-suey-with-veg",
+   "name": "Chinese Chop Suey with Veg",
+   "category": "Snacks",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 190,
+   "mrp": 206,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Raw Vegetables",
+    "Raw Noodles"
+   ],
+   "image": "/dishes/chinese-chop-suey-with-veg.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH219",
+   "slug": "drums-of-heaven",
+   "name": "Drums of Heaven",
+   "category": "Snacks",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 265,
+   "mrp": 281,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken Wings",
+    "Egg",
+    "Hot Garlic Sauce"
+   ],
+   "image": "/dishes/drums-of-heaven.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH299",
+   "slug": "chicken-soup",
+   "name": "Chicken Soup",
+   "category": "Soup & Stew",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 120,
+   "mrp": 136,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken (boneless)",
+    "Milk",
+    "Fresh Cream"
+   ],
+   "image": "/dishes/chicken-soup.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH300",
+   "slug": "chicken-stew",
+   "name": "Chicken Stew",
+   "category": "Soup & Stew",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 130,
+   "mrp": 146,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Dise Vegetables",
+    "Chicken (with Bone)"
+   ],
+   "image": "/dishes/chicken-stew.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH301",
+   "slug": "egg-white-chicken-stew",
+   "name": "Egg White Chicken Stew",
+   "category": "Soup & Stew",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 155,
+   "mrp": 171,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Dise Vegetables",
+    "Chicken (with Bone)",
+    "Egg White"
+   ],
+   "image": "/dishes/egg-white-chicken-stew.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH302",
+   "slug": "mix-veg-stew-with-ghee",
+   "name": "Mix Veg Stew with Ghee",
+   "category": "Soup & Stew",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 95,
+   "mrp": 111,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Dise Vegetables",
+    "Ghee"
+   ],
+   "image": "/dishes/mix-veg-stew-with-ghee.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH303",
+   "slug": "mix-veg-stew-with-olive-oil",
+   "name": "Mix Veg Stew with Olive Oil",
+   "category": "Soup & Stew",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 105,
+   "mrp": 121,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Dise Vegetables"
+   ],
+   "image": "/dishes/mix-veg-stew-with-olive-oil.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH297",
+   "slug": "mushroom-soup",
+   "name": "Mushroom Soup",
+   "category": "Soup & Stew",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 136,
+   "mrp": 152,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Mushroom",
+    "Butter",
+    "Flour"
+   ],
+   "image": "/dishes/mushroom-soup.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH298",
+   "slug": "tomato-soup",
+   "name": "Tomato Soup",
+   "category": "Soup & Stew",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 95,
+   "mrp": 111,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Tomato",
+    "Garlic"
+   ],
+   "image": "/dishes/tomato-soup.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH203",
+   "slug": "fitkhao-special-chicken-multigrain-wrap",
+   "name": "Fitkhao Special Chicken Multigrain Wrap",
+   "category": "Wrap",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 239,
+   "mrp": 255,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [],
+   "image": "/dishes/fitkhao-special-chicken-multigrain-wrap.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH205",
+   "slug": "fitkhao-special-chicken-wrap",
+   "name": "Fitkhao Special Chicken Wrap",
+   "category": "Wrap",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 233,
+   "mrp": 249,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Chicken"
+   ],
+   "image": "/dishes/fitkhao-special-chicken-wrap.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH204",
+   "slug": "fitkhao-special-veg-multigrain-wrap",
+   "name": "Fitkhao Special Veg Multigrain Wrap",
+   "category": "Wrap",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 224,
+   "mrp": 240,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Tofu"
+   ],
+   "image": "/dishes/fitkhao-special-veg-multigrain-wrap.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH206",
+   "slug": "fitkhao-special-veg-wrap",
+   "name": "Fitkhao Special Veg Wrap",
+   "category": "Wrap",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 217,
+   "mrp": 233,
+   "serving": 1,
+   "nutrition": null,
+   "ingredients": [
+    "Multi grain flour",
+    "Raw Vegetables",
+    "Paneer"
+   ],
+   "image": "/dishes/fitkhao-special-veg-wrap.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH211",
+   "slug": "gf-non-veg-methi-ragi-chicken-wrap",
+   "name": "GF Non Veg Methi Ragi Chicken Wrap",
+   "category": "Wrap",
+   "diet": "non-veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 277,
+   "mrp": 293,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 387,
+    "protein": 26.9,
+    "carbs": 37.6,
+    "fat": 13.9
+   },
+   "ingredients": [
+    "Rice Flour",
+    "Ragi flour",
+    "Chicken (boneless)",
+    "Kastori Methi",
+    "Cucumber",
+    "Carrot",
+    "Onion",
+    "Capsicum"
+   ],
+   "image": "/dishes/gf-non-veg-methi-ragi-chicken-wrap.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH209",
+   "slug": "gf-veg-methi-ragi-wrap-soya-kabab",
+   "name": "GF Veg Methi Ragi Wrap - Soya Kabab",
+   "category": "Wrap",
+   "diet": "veg",
+   "glutenFree": true,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 198,
+   "mrp": 214,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 375,
+    "protein": 23.1,
+    "carbs": 52.2,
+    "fat": 8.3
+   },
+   "ingredients": [
+    "Rice Flour",
+    "Ragi flour",
+    "Soya Kabab",
+    "Capsicum",
+    "Carrot",
+    "Onion",
+    "Tomato"
+   ],
+   "image": "/dishes/gf-veg-methi-ragi-wrap-soya-kabab.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH210",
+   "slug": "non-veg-methi-ragi-chicken-wrap",
+   "name": "Non Veg Methi Ragi Chicken Wrap",
+   "category": "Wrap",
+   "diet": "non-veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 283,
+   "mrp": 299,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 382,
+    "protein": 26.9,
+    "carbs": 35.9,
+    "fat": 13.9
+   },
+   "ingredients": [
+    "Ragi flour",
+    "Besan",
+    "Chicken (boneless)",
+    "Kastori Methi",
+    "Cucumber",
+    "Onion",
+    "Carrot",
+    "Capsicum"
+   ],
+   "image": "/dishes/non-veg-methi-ragi-chicken-wrap.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH208",
+   "slug": "veg-methi-ragi-wrap-paneer",
+   "name": "Veg Methi Ragi Wrap - Paneer",
+   "category": "Wrap",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 220,
+   "mrp": 236,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 370,
+    "protein": 23.1,
+    "carbs": 50.5,
+    "fat": 8.3
+   },
+   "ingredients": [
+    "Ragi flour",
+    "Besan",
+    "Cucumber",
+    "Onion",
+    "Tomato",
+    "Paneer"
+   ],
+   "image": "/dishes/veg-methi-ragi-wrap-paneer.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  },
+  {
+   "id": "DSH207",
+   "slug": "veg-methi-ragi-wrap-soya-kabab",
+   "name": "Veg Methi Ragi Wrap - Soya Kabab",
+   "category": "Wrap",
+   "diet": "veg",
+   "glutenFree": false,
+   "treat": false,
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "snacks"
+   ],
+   "price": 205,
+   "mrp": 221,
+   "serving": 1,
+   "nutrition": {
+    "kcal": 370,
+    "protein": 23.1,
+    "carbs": 50.5,
+    "fat": 8.3
+   },
+   "ingredients": [
+    "Ragi flour",
+    "Besan",
+    "Soya Kabab",
+    "Cucumber",
+    "Carrot",
+    "Tomato"
+   ],
+   "image": "/dishes/veg-methi-ragi-wrap-soya-kabab.webp",
+   "imageWidth": 1100,
+   "imageHeight": 1100
+  }
+ ]
+}
