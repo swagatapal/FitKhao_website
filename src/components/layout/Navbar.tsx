@@ -4,16 +4,16 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, ShoppingBag, UserRound, X, ArrowRight } from "lucide-react";
+import { Menu, Headset, UserRound, X, ArrowRight } from "lucide-react";
 import { site } from "@/config/site";
-import { useCart } from "@/store/cart";
+import { useAppGate } from "@/components/app-gate/AppGate";
 import { Logo } from "@/components/ui/misc";
 import { cn } from "@/lib/format";
 import { buttonClass } from "@/components/ui/Button";
 
 export function Navbar() {
   const pathname = usePathname();
-  const { count, open, ready } = useCart();
+  const { prompt } = useAppGate();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -71,40 +71,33 @@ export function Navbar() {
                       />
                     )}
                     {item.label}
+                    {item.badge && (
+                      <span className="ml-1.5 rounded-full bg-saffron/20 px-1.5 py-0.5 align-middle text-[10px] font-bold uppercase tracking-wide text-[#8a5a0f]">
+                        {item.badge}
+                      </span>
+                    )}
                   </Link>
                 </li>
               ))}
             </ul>
 
             <div className="flex items-center gap-1.5">
-              <Link
-                href="/login"
+              <button
+                type="button"
+                onClick={() => prompt("login")}
                 className="hidden h-11 items-center gap-2 rounded-full px-4 text-[14.5px] font-semibold text-ink hover:bg-ink/5 sm:inline-flex"
               >
                 <UserRound className="size-4" aria-hidden />
                 Login / Sign Up
-              </Link>
-              <button
-                type="button"
-                onClick={open}
-                className="relative grid size-11 place-items-center rounded-full bg-ink text-white transition hover:bg-brand-800"
-                aria-label={`Open cart${ready && count ? `, ${count} items` : ""}`}
-              >
-                <ShoppingBag className="size-[18px]" aria-hidden />
-                <AnimatePresence>
-                  {ready && count > 0 && (
-                    <motion.span
-                      key={count}
-                      initial={{ scale: 0.4, opacity: 0 }}
-                      animate={{ scale: 1, opacity: 1 }}
-                      exit={{ scale: 0.4, opacity: 0 }}
-                      className="absolute -right-0.5 -top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-brand-500 px-1 text-[11px] font-bold ring-2 ring-white"
-                    >
-                      {count}
-                    </motion.span>
-                  )}
-                </AnimatePresence>
               </button>
+              <Link
+                href="/support"
+                className="inline-flex h-11 items-center gap-2 rounded-full bg-ink px-3.5 text-[14.5px] font-semibold text-white transition hover:bg-brand-800 sm:px-4"
+                aria-label="Help & Support"
+              >
+                <Headset className="size-[18px]" aria-hidden />
+                <span className="hidden sm:inline">Help</span>
+              </Link>
               <button
                 type="button"
                 onClick={() => setMobileOpen(true)}
@@ -160,16 +153,30 @@ export function Navbar() {
                       isActive(item.href) ? "text-brand-300" : "text-white",
                     )}
                   >
-                    {item.label}
+                    <span>
+                      {item.label}
+                      {item.badge && (
+                        <span className="ml-2 rounded-full bg-saffron/25 px-2 py-0.5 align-middle font-sans text-xs font-bold uppercase tracking-wide text-saffron">
+                          {item.badge}
+                        </span>
+                      )}
+                    </span>
                     <ArrowRight className="size-5 opacity-50" aria-hidden />
                   </Link>
                 </motion.li>
               ))}
             </ul>
             <div className="container-x grid grid-cols-2 gap-3 pb-8 pt-6">
-              <Link href="/login" onClick={() => setMobileOpen(false)} className={buttonClass("glass", "lg")}>
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileOpen(false);
+                  prompt("login");
+                }}
+                className={buttonClass("glass", "lg")}
+              >
                 Login / Sign Up
-              </Link>
+              </button>
               <Link href="/meal-plans" onClick={() => setMobileOpen(false)} className={buttonClass("primary", "lg")}>
                 Meal Plans
               </Link>

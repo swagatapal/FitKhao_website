@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
-import { Info } from "lucide-react";
 import { cn } from "@/lib/format";
 import type { Diet } from "@/data/menu";
 import { Reveal } from "./Reveal";
@@ -99,21 +98,6 @@ export function Pill({
 }
 
 /** Shown on every flow that would need the backend to complete. */
-export function IntegrationNotice({ children, className }: { children: ReactNode; className?: string }) {
-  return (
-    <div
-      role="note"
-      className={cn(
-        "flex gap-3 rounded-2xl border border-[#f1dcb4] bg-[#fdf6e8] p-4 text-sm leading-relaxed text-[#7a5212]",
-        className,
-      )}
-    >
-      <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
-      <div>{children}</div>
-    </div>
-  );
-}
-
 export function Logo({ className, tone = "dark" }: { className?: string; tone?: "dark" | "light" }) {
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>

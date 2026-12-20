@@ -3,8 +3,12 @@ import { formatINR } from "@/lib/format";
 
 export const faqs = [
   {
+    q: "Can I order or subscribe on this website?",
+    a: "No. Ordering food, starting a meal plan, booking a consultation and managing your account all happen in the FitKhao app on Android and iPhone. The website shows our menu, plans and prices so you can look around first.",
+  },
+  {
     q: "Do I need a meal plan to order food?",
-    a: "No. Anyone can order dishes from our menu one at a time, with calories and macros shown for each dish. Meal plans are for people who want a dietitian-led routine.",
+    a: "No. Anyone can order dishes from our menu one at a time in the FitKhao app, with calories and macros shown for each dish. Meal plans are for people who want a dietitian-led routine.",
   },
   {
     q: "Can I book a dietitian consultation without buying a plan?",
@@ -28,10 +32,10 @@ export const faqs = [
   },
   {
     q: "Can I book diagnostic tests through FitKhao?",
-    a: "Yes, separately from food and plans. Choose your tests, pick home sample collection where available, and share the reports with your dietitian if you like.",
+    a: "Diagnostic test booking is coming soon. Until then, you can share recent reports with your dietitian during your consultation.",
   },
   {
     q: "Are prices inclusive of GST?",
-    a: `Plan prices are shown before GST. ${pricing.gstPercent}% GST is added at checkout.`,
+    a: `Plan prices are shown before GST. ${pricing.gstPercent}% GST is added when you pay in the app.`,
   },
 ];

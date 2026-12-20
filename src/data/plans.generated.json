@@ -1,0 +1,125 @@
+{
+ "syncedAt": "2026-12-20",
+ "plans": [
+  {
+   "code": "PLN002",
+   "name": "Ignite",
+   "description": "",
+   "price": 3000,
+   "discountPrice": 0,
+   "consultationFee": 700,
+   "gstPercent": 5,
+   "days": 7,
+   "mealsPerDay": 4,
+   "consultations": 1,
+   "suggested": false,
+   "dietChart": true,
+   "freeDelivery": true,
+   "snacks": true,
+   "remedy": false,
+   "outletDiscountPercent": 5,
+   "serviceStartAfterDays": 4,
+   "customFeatures": [
+    "Fitkhao Kick-start your healthy transformation journey with our One Week Plan",
+    "No Cooking Hassle for 7 Days",
+    "Enjoy a fresh variety of meals, with new or alternate options served for most meals"
+   ]
+  },
+  {
+   "code": "PLN003",
+   "name": "Elevate",
+   "description": "",
+   "price": 5500,
+   "discountPrice": 0,
+   "consultationFee": 700,
+   "gstPercent": 5,
+   "days": 15,
+   "mealsPerDay": 4,
+   "consultations": 1,
+   "suggested": true,
+   "dietChart": true,
+   "freeDelivery": true,
+   "snacks": true,
+   "remedy": false,
+   "outletDiscountPercent": 8,
+   "serviceStartAfterDays": 4,
+   "customFeatures": [
+    "Fitkhao Kick-start your healthy transformation journey with our 15 days Plan",
+    "No Cooking Hassle for 15 Days",
+    "Enjoy a fresh variety of meals, with new or alternate options served for most meals"
+   ]
+  },
+  {
+   "code": "PLN004",
+   "name": "Thrive",
+   "description": "",
+   "price": 9960,
+   "discountPrice": 0,
+   "consultationFee": 700,
+   "gstPercent": 5,
+   "days": 30,
+   "mealsPerDay": 4,
+   "consultations": 2,
+   "suggested": false,
+   "dietChart": true,
+   "freeDelivery": true,
+   "snacks": true,
+   "remedy": true,
+   "outletDiscountPercent": 10,
+   "serviceStartAfterDays": 4,
+   "customFeatures": [
+    "Fitkhao Kick-start your healthy transformation journey with our 30 days Plan",
+    "No Cooking Hassle for 30 Days",
+    "Enjoy a fresh variety of meals, with new or alternate options served for most meals"
+   ]
+  },
+  {
+   "code": "PLN005",
+   "name": "Transform",
+   "description": "",
+   "price": 19999,
+   "discountPrice": 0,
+   "consultationFee": 700,
+   "gstPercent": 5,
+   "days": 30,
+   "mealsPerDay": 4,
+   "consultations": 2,
+   "suggested": false,
+   "dietChart": true,
+   "freeDelivery": true,
+   "snacks": true,
+   "remedy": true,
+   "outletDiscountPercent": 12,
+   "serviceStartAfterDays": 4,
+   "customFeatures": [
+    "Fitkhao Kick-start your healthy transformation journey with our 30 days Plan",
+    "No Cooking Hassle for 30 Days",
+    "Enjoy a fresh variety of Premium meals, with new or alternate options served for most meals"
+   ]
+  },
+  {
+   "code": "PLN006",
+   "name": "Signature",
+   "description": "",
+   "price": 23999,
+   "discountPrice": 0,
+   "consultationFee": 700,
+   "gstPercent": 5,
+   "days": 30,
+   "mealsPerDay": 4,
+   "consultations": 2,
+   "suggested": false,
+   "dietChart": true,
+   "freeDelivery": true,
+   "snacks": true,
+   "remedy": true,
+   "outletDiscountPercent": 15,
+   "serviceStartAfterDays": 4,
+   "customFeatures": [
+    "Fitkhao Kick-start your healthy transformation journey with our 30 days Plan",
+    "No Cooking Hassle for 30 Days",
+    "Enjoy a fresh variety of Signature recipes, with new or alternate options served for most meals"
+   ]
+  }
+ ]
+}

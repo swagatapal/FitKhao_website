@@ -26,7 +26,7 @@ export function Conditions() {
           {conditions.map((c, i) => (
             <RevealItem key={c.id} className={cn(i === 0 && "col-span-2 lg:row-span-2")}>
               <Link
-                href={`/meal-plans?condition=${c.id}#finder`}
+                href="/meal-plans#pricing"
                 className={cn(
                   "group relative flex h-full flex-col justify-between overflow-hidden rounded-[22px] border border-line bg-gradient-to-br p-4 transition-all sm:rounded-[26px] sm:p-6 duration-500 hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift",
                   groupTone[c.group],

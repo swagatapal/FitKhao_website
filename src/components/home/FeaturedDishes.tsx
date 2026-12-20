@@ -34,8 +34,8 @@ export function FeaturedDishes() {
             </p>
             <h2 className="display-lg">Healthy food that makes you hungry.</h2>
             <p className="lead mt-5">
-              Order any of our {dishes.length} outlet dishes on its own, with calories and macros on every plate. No
-              plan, no subscription.
+              Order any of our {dishes.length} outlet dishes on its own in the FitKhao app, with calories and macros on
+              every plate. No plan, no subscription.
             </p>
           </Reveal>
           <Reveal delay={0.1} className="flex items-center gap-3">

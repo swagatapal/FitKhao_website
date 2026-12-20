@@ -5,7 +5,7 @@ import type { Dish } from "@/data/menu";
 import { isHighProtein } from "@/data/menu";
 import { formatINR, cn } from "@/lib/format";
 import { DietMark } from "@/components/ui/misc";
-import { AddToCart } from "@/components/cart/AddToCart";
+import { OrderInApp } from "@/components/menu/OrderInApp";
 
 /**
  * `responsive` (default): a compact row on phones (photo left, details right),
@@ -137,7 +137,7 @@ export function DishCard({
               <span className="ml-1.5 text-sm text-ink-mute line-through tabular-nums">{formatINR(dish.mrp)}</span>
             )}
           </div>
-          <AddToCart slug={dish.slug} name={dish.name} className="relative z-10 shrink-0" />
+          <OrderInApp name={dish.name} className="relative z-10 shrink-0" />
         </div>
       </div>
     </article>

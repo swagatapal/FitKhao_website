@@ -1,11 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Manrope } from "next/font/google";
 import { site } from "@/config/site";
-import { CartProvider } from "@/store/cart";
+import { AppGateProvider } from "@/components/app-gate/AppGate";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { CartDrawer } from "@/components/cart/CartDrawer";
-import { MobileCartBar } from "@/components/cart/MobileCartBar";
 import "./globals.css";
 
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
@@ -55,13 +53,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         >
           Skip to content
         </a>
-        <CartProvider>
+        <AppGateProvider>
           <Navbar />
           <main id="main">{children}</main>
           <Footer />
-          <MobileCartBar />
-          <CartDrawer />
-        </CartProvider>
+        </AppGateProvider>
       </body>
     </html>
   );

@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import Image from "next/image";
 import { ArrowRight, CalendarCheck2, ChefHat, ClipboardList, MessagesSquare, Target, Truck, Check, X } from "lucide-react";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { PlanPricing } from "@/components/plans/PlanPricing";
-import { PlanFinder } from "@/components/plans/PlanFinder";
+import { AppBadges } from "@/components/layout/AppBadges";
 import { ButtonLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/misc";
 import { Reveal } from "@/components/ui/Reveal";
 import { FaqList } from "@/components/home/Faq";
-import { pricing, monthlyRange } from "@/config/pricing";
+import { pricing } from "@/config/pricing";
+import { plans, cheapestPlan, lengthLabel } from "@/data/plans";
 import { formatINR } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Personalised Meal Plans – 4 dietitian-planned meals a day",
-  description: `Dietitian-led meal plans for 11 nutrition categories. 4 freshly cooked meals a day, reviewed every ${pricing.reviewEveryDays} days. 7, 15 and 30-day plans from ${formatINR(3960)}.`,
+  description: `Dietitian-led meal plans for 11 nutrition categories. ${plans.length} plans, from ${cheapestPlan ? `${formatINR(cheapestPlan.price)} for ${cheapestPlan.days} days` : "7 days"}. Subscribe in the FitKhao app.`,
   alternates: { canonical: "/meal-plans" },
 };
 
@@ -40,7 +40,8 @@ const compare = [
 const planFaqs = [
   { q: "What are the four meals?", a: "Breakfast, lunch, an evening snack and dinner, as set out on your diet chart. Your dietitian decides portions and timing." },
   { q: "Can I pause or change my plan?", a: "Talk to your dietitian or our team in the app. Your chart can be adjusted at each review, and plans can be renewed or extended." },
-  { q: "Do I need recent reports?", a: "They help. Bring any recent blood work. If you need tests, you can book them separately on our diagnostics page." },
+  { q: "Do I need recent reports?", a: "They help. Bring any recent blood work to your consultation. Diagnostic test booking on FitKhao is coming soon." },
+  { q: "Where do I subscribe?", a: "In the FitKhao app on Android or iPhone. The website lists the plans and prices so you can compare them first." },
   { q: "Is a meal plan medical treatment?", a: "No. Plans support you in managing your condition through food, alongside your doctor's care. Our dietitians never change medication." },
 ];
 
@@ -54,14 +55,14 @@ export default function MealPlansPage() {
             Four meals a day, <span className="text-brand-500">planned around your body.</span>
           </>
         }
-        lead={`A dietitian writes your chart. Our kitchen cooks it. We deliver it daily and review it every ${pricing.reviewEveryDays} days. Plans from ${formatINR(pricing.plans[0].price as number)} for 7 days.`}
+        lead={`A dietitian writes your chart. Our kitchen cooks it. We deliver it daily and review it every ${pricing.reviewEveryDays} days. ${cheapestPlan ? ` Plans from ${formatINR(cheapestPlan.price)} for ${lengthLabel(cheapestPlan)}.` : ""}`}
       >
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-          <ButtonLink href="#finder" size="lg" icon={<ArrowRight className="size-4" />}>
-            Find My Meal Plan
+          <ButtonLink href="#pricing" size="lg" icon={<ArrowRight className="size-4" />}>
+            See plans &amp; prices
           </ButtonLink>
-          <ButtonLink href="#pricing" size="lg" variant="outline">
-            See prices
+          <ButtonLink href="/support#callback" size="lg" variant="outline">
+            Request a call back
           </ButtonLink>
         </div>
       </PageHeader>
@@ -99,7 +100,7 @@ export default function MealPlansPage() {
           <SectionHeading
             eyebrow="Plans & pricing"
             title="Choose your pace."
-            lead={`Every plan includes a consultation, a personalised chart and ${pricing.mealsPerDay} meals a day. The 30-day plan is ${formatINR(monthlyRange.min)} or ${formatINR(monthlyRange.max)} depending on your service area.`}
+            lead="The same plans you'll find in the FitKhao app. Every plan includes nutritionist consultations, a personal diet chart and freshly cooked meals delivered daily."
           />
           <div className="mt-12">
             <PlanPricing />
@@ -107,15 +108,29 @@ export default function MealPlansPage() {
         </div>
       </section>
 
-      {/* Finder */}
-      <section id="finder" className="scroll-mt-24 py-20 sm:py-32">
+      {/* Start in the app */}
+      <section id="start" className="scroll-mt-24 py-20 sm:py-28">
         <div className="container-x">
-          <SectionHeading align="center" eyebrow="Plan finder" title="Find your meal plan in a minute." lead="Answer four quick questions and we'll match you to a plan." />
-          <div className="mx-auto mt-12 max-w-5xl">
-            <Suspense fallback={<div className="h-[560px] animate-pulse rounded-[36px] bg-white" aria-busy="true" />}>
-              <PlanFinder />
-            </Suspense>
-          </div>
+          <Reveal className="grid items-center gap-10 rounded-[36px] bg-brand-100 p-8 sm:p-12 lg:grid-cols-[1.2fr_1fr]">
+            <div>
+              <p className="eyebrow">Start your plan</p>
+              <h2 className="display-md mt-3">Subscribe in the FitKhao app.</h2>
+              <p className="lead mt-4 max-w-xl">
+                Pick your plan, tell us your goal and choose your delivery slots in the app. Your nutritionist takes it from
+                there.
+              </p>
+              <AppBadges className="mt-8" />
+            </div>
+            <div className="rounded-[28px] bg-white p-6 sm:p-8">
+              <p className="font-display text-xl font-bold">Not sure which plan fits?</p>
+              <p className="mt-2 leading-relaxed text-ink-soft">
+                Leave your number and our team will call you to help you choose. No payment, no commitment.
+              </p>
+              <ButtonLink href="/support#callback" className="mt-6" icon={<ArrowRight className="size-4" />}>
+                Request a call back
+              </ButtonLink>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -153,7 +168,7 @@ export default function MealPlansPage() {
               </table>
             </Reveal>
             <div className="mt-6 flex flex-wrap gap-3">
-              <ButtonLink href="#finder" icon={<ArrowRight className="size-4" />}>Build Your Meal Plan</ButtonLink>
+              <ButtonLink href="#pricing" icon={<ArrowRight className="size-4" />}>See the plans</ButtonLink>
               <ButtonLink href="/menu" variant="outline">Explore Food</ButtonLink>
             </div>
           </div>

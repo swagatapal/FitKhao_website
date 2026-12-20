@@ -22,6 +22,8 @@ const API_BASE =
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const outJson = path.join(root, "src/data/menu.generated.json");
+const outPlans = path.join(root, "src/data/plans.generated.json");
+const outLegal = path.join(root, "src/data/legal.generated.json");
 const outImg = path.join(root, "public/dishes");
 
 const slugify = (s) =>
@@ -76,13 +78,91 @@ function tidyName(name) {
 
 async function loadDishes(file) {
   if (file) return JSON.parse(await fs.readFile(file, "utf8"));
-  const res = await fetch(`${API_BASE}/api/adm/outlet-dish`);
+  const res = await fetch(`${API_BASE}/api/adm/outlet-dish?isActive=true&page=1&limit=500`);
   if (!res.ok) throw new Error(`Menu API returned ${res.status}`);
   return res.json();
 }
 
+async function getJson(p) {
+  const res = await fetch(`${API_BASE}${p}`);
+  if (!res.ok) throw new Error(`${p} returned ${res.status}`);
+  return res.json();
+}
+
+const normaliseCategory = (name) => name.replace("Indo - Chinese", "Indo-Chinese").trim();
+
+/** Active outlet-menu categories, in the order the app lists them. */
+async function loadCategories() {
+  const json = await getJson("/api/adm/outlet-dish-category?isActive=true");
+  return json.data.categories.filter((c) => c.isActive).map((c) => normaliseCategory(c.name));
+}
+
+/** Active subscription plans, same source as the app's plan list. */
+async function syncPlans() {
+  const json = await getJson("/api/adm/subscription-plan");
+  const plans = json.data.plans
+    .filter((p) => p.isActive)
+    .map((p) => ({
+      code: p.planCode,
+      name: p.name.trim(),
+      description: p.description ?? "",
+      price: Math.round(p.price),
+      discountPrice: Math.round(p.discountPrice ?? 0),
+      consultationFee: Math.round(p.consultationFee ?? 0),
+      gstPercent: p.gstPercentage ?? 0,
+      days: p.durationInDays,
+      mealsPerDay: p.features?.mealCountPerDay ?? 0,
+      consultations: p.features?.consultationCount ?? 0,
+      suggested: !!p.features?.suggestedPlan,
+      dietChart: !!p.features?.dietChart,
+      freeDelivery: !!p.features?.freeDelivery,
+      snacks: !!p.features?.snacks,
+      remedy: !!p.features?.remedy,
+      outletDiscountPercent: p.features?.outletFoodDiscount ? (p.features?.outletFoodDiscountPercent ?? 0) : 0,
+      serviceStartAfterDays: p.features?.serviceStartAfterDays ?? null,
+      customFeatures: (p.features?.customFeatures ?? []).map((f) => f.replace(/\s+/g, " ").trim()).filter(Boolean),
+    }))
+    .sort((a, b) => a.price - b.price);
+  await fs.writeFile(outPlans, JSON.stringify({ syncedAt: new Date().toISOString().slice(0, 10), plans }, null, 1));
+  console.log(`Wrote ${plans.length} active plans to ${path.relative(root, outPlans)}`);
+}
+
+/** Terms and privacy policy text, same as the app's policy screen. */
+async function syncLegal() {
+  const out = { syncedAt: new Date().toISOString().slice(0, 10) };
+  for (const [key, code] of [["terms", "terms"], ["privacy", "privacy_policy"]]) {
+    const json = await getJson(`/api/app-content/${code}`);
+    out[key] = { details: json.data.content.details, updatedAt: json.data.content.updatedAt ?? null };
+  }
+  await fs.writeFile(outLegal, JSON.stringify(out, null, 1));
+  console.log(`Wrote terms and privacy to ${path.relative(root, outLegal)}`);
+}
+
+/** Each part is independent: a failure keeps the previously synced file. */
 async function main() {
+  const parts = [
+    ["menu", () => syncMenu()],
+    ["plans", syncPlans],
+    ["legal", syncLegal],
+  ];
+  let failed = 0;
+  for (const [name, run] of parts) {
+    try {
+      await run();
+    } catch (e) {
+      failed++;
+      console.warn(`sync ${name} failed, keeping the existing file: ${e.message}`);
+    }
+  }
+  if (failed && process.env.SYNC_STRICT) process.exit(1);
+}
+
+async function syncMenu() {
   const raw = await loadDishes(process.argv[2]);
+  const categoryOrder = await loadCategories().catch((e) => {
+    console.warn(`categories: ${e.message}`);
+    return [];
+  });
   const dishes = raw.data.dishes.filter((d) => d.isActive && d.imageUrl);
   await fs.mkdir(outImg, { recursive: true });
 
@@ -143,7 +223,7 @@ async function main() {
       id: d.dishCode,
       slug,
       name,
-      category: d.category.name.replace("Indo - Chinese", "Indo-Chinese"),
+      category: normaliseCategory(d.category.name),
       diet,
       glutenFree,
       treat: /cheat meal/i.test(d.name),
@@ -163,14 +243,17 @@ async function main() {
   }
 
   out.sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+  // Categories as the app shows them: active in the admin and with at least one dish.
+  const used = new Set(out.map((d) => d.category));
+  const categories = [
+    ...categoryOrder.filter((c) => used.has(c)),
+    ...[...used].filter((c) => !categoryOrder.includes(c)).sort(),
+  ];
   await fs.writeFile(
     outJson,
-    JSON.stringify({ syncedAt: new Date().toISOString().slice(0, 10), dishes: out }, null, 1),
+    JSON.stringify({ syncedAt: new Date().toISOString().slice(0, 10), categories, dishes: out }, null, 1),
   );
   console.log(`Wrote ${out.length} dishes to ${path.relative(root, outJson)}`);
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+main();

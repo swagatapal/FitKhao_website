@@ -8,7 +8,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import { Pill } from "@/components/ui/misc";
 import { Reveal } from "@/components/ui/Reveal";
 
-/** Consultation + diagnostics: two services anyone can book on their own. */
+/** Consultation (booked in the app) + diagnostics (coming soon). */
 export function ServicesSplit() {
   const d = dietitians[0];
   const popular = diagnosticTests.filter((t) => t.popular);
@@ -21,7 +21,7 @@ export function ServicesSplit() {
           <p className="eyebrow mb-4">Book on its own</p>
           <h2 className="display-lg">Expert care, without the commitment.</h2>
           <p className="lead mx-auto mt-5 max-w-2xl">
-            Consultations and diagnostic tests are separate services. Book either one without a meal plan.
+            Consultations are a separate service: book one in the FitKhao app, no meal plan needed. Diagnostic tests are coming soon.
           </p>
         </Reveal>
 
@@ -80,12 +80,12 @@ export function ServicesSplit() {
           <Reveal delay={0.1} className="relative flex flex-col overflow-hidden rounded-[36px] border border-line bg-white p-8 sm:p-10">
             <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 size-72 rounded-full bg-[#f5f0dc] blur-2xl" />
             <Pill tone="saffron" className="relative self-start">
-              <FlaskConical className="size-3.5" aria-hidden /> Diagnostic tests
+              <FlaskConical className="size-3.5" aria-hidden /> Diagnostic tests · Coming soon
             </Pill>
             <h3 className="display-md relative mt-6">Know your numbers.</h3>
             <p className="relative mt-4 leading-relaxed text-ink-soft">
-              Book common tests with home sample collection where available. Share reports with your dietitian in one
-              tap.
+              Test booking with home sample collection is coming soon. You&apos;ll be able to share reports with your
+              dietitian in one tap.
             </p>
             <ul className="relative mt-6 flex flex-wrap gap-2">
               {popular.map((t) => (
@@ -97,7 +97,7 @@ export function ServicesSplit() {
             <div className="relative mt-6 flex items-center gap-3 rounded-2xl bg-cream p-4 text-sm">
               <Home className="size-5 shrink-0 text-brand-600" aria-hidden />
               <span>
-                Home sample collection available
+                Home sample collection, coming soon
                 <span className="block text-ink-mute">
                   Tests from {formatINR(from)}
                   {pricesIndicative && " (indicative)"}
@@ -105,8 +105,8 @@ export function ServicesSplit() {
               </span>
             </div>
             <div className="relative mt-auto pt-8">
-              <ButtonLink href="/diagnostics" size="lg" icon={<ArrowRight className="size-4" />}>
-                Book a Diagnostic Test
+              <ButtonLink href="/diagnostics" size="lg" variant="outline" icon={<ArrowRight className="size-4" />}>
+                Book a Test · Coming soon
               </ButtonLink>
             </div>
           </Reveal>
