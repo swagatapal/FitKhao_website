@@ -7,7 +7,7 @@ import { dishes, getDish, relatedDishes, dietLabels, isHighProtein } from "@/dat
 import { formatINR } from "@/lib/format";
 import { DietMark, Pill } from "@/components/ui/misc";
 import { DishCard } from "@/components/menu/DishCard";
-import { AddToCart } from "@/components/cart/AddToCart";
+import { OrderInApp } from "@/components/menu/OrderInApp";
 import { Reveal } from "@/components/ui/Reveal";
 import { NutritionPanel } from "@/components/menu/NutritionPanel";
 import { site } from "@/config/site";
@@ -111,14 +111,12 @@ export default async function DishPage({ params }: PageProps<"/menu/[slug]">) {
                 )}
               </div>
               <p className="mt-1 text-sm text-ink-mute">
-                {dish.serving > 1 ? `Serves ${dish.serving}` : "1 serving"} · Taxes and delivery at checkout
+                {dish.serving > 1 ? `Serves ${dish.serving}` : "1 serving"} · Taxes and delivery shown in the app
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
-                <AddToCart slug={dish.slug} name={dish.name} variant="full" />
-                <Link href="/cart" className="text-sm font-semibold text-brand-700 hover:underline">
-                  View cart
-                </Link>
+                <OrderInApp name={dish.name} variant="full" />
+                <p className="text-sm text-ink-mute">Ordering and payment happen in the FitKhao app.</p>
               </div>
             </Reveal>
 

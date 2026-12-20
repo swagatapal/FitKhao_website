@@ -12,16 +12,15 @@ const columns = [
       { label: "Salads", href: "/menu?category=Salad" },
       { label: "Ramen bowls", href: "/menu?category=Ramen" },
       { label: "Wraps", href: "/menu?category=Wrap" },
-      { label: "Your cart", href: "/cart" },
     ],
   },
   {
     title: "Plan",
     links: [
       { label: "Meal Plans", href: "/meal-plans" },
-      { label: "Find my plan", href: "/meal-plans#finder" },
+      { label: "Plans & prices", href: "/meal-plans#pricing" },
       { label: "Consult a Dietitian", href: "/consult" },
-      { label: "Book a Test", href: "/diagnostics" },
+      { label: "Book a Test (soon)", href: "/diagnostics" },
     ],
   },
   {
@@ -29,7 +28,9 @@ const columns = [
     links: [
       { label: "About Us", href: "/about" },
       { label: "How It Works", href: "/how-it-works" },
-      { label: "My Account", href: "/account" },
+      { label: "Contact Us", href: "/contact" },
+      { label: "Help & Support", href: "/support" },
+      { label: "Investors & franchise", href: "/contact?type=investor" },
       { label: "FAQs", href: "/#faq" },
     ],
   },
@@ -76,21 +77,25 @@ export function Footer() {
                 </li>
                 {contact.phone && (
                   <li>
-                    <a href={`tel:${contact.phone}`} className="flex gap-2.5 hover:text-white">
+                    <a href={`tel:+91${contact.phone}`} className="flex gap-2.5 whitespace-nowrap hover:text-white">
                       <Phone className="mt-0.5 size-4 shrink-0 text-brand-300" aria-hidden />
-                      {contact.phone}
+                      +91 {contact.phone}
                     </a>
                   </li>
                 )}
                 {contact.email && (
                   <li>
-                    <a href={`mailto:${contact.email}`} className="flex gap-2.5 hover:text-white">
+                    <a href={`mailto:${contact.email}`} className="flex gap-2.5 break-all hover:text-white">
                       <Mail className="mt-0.5 size-4 shrink-0 text-brand-300" aria-hidden />
                       {contact.email}
                     </a>
                   </li>
                 )}
-                <li className="text-sm text-white/50">Or message us in the FitKhao app.</li>
+                <li>
+                  <Link href="/support#callback" className="text-sm font-semibold text-brand-300 hover:underline">
+                    Request a call back
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>
@@ -107,7 +112,11 @@ export function Footer() {
             Always follow your doctor&apos;s advice. Meals are cooked in our FSSAI-licensed kitchen.
           </p>
           <div className="flex flex-col justify-between gap-3 sm:flex-row">
-            <p>© 2026 FitKhao. All rights reserved.</p>
+            <p>
+              © 2026 FitKhao. All rights reserved. ·{" "}
+              <Link href="/privacy" className="hover:text-white">Privacy Policy</Link> ·{" "}
+              <Link href="/terms" className="hover:text-white">Terms &amp; Conditions</Link>
+            </p>
             <p>Healthy Food. Happy You.</p>
           </div>
         </div>

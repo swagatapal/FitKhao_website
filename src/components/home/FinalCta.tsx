@@ -6,7 +6,7 @@ import { site } from "@/config/site";
 
 export function FinalCta({
   title = "Start your healthy journey.",
-  text = "Book a consultation, pick a plan, or just order lunch. However you start, we'll help you eat better.",
+  text = "Book a consultation, pick a plan, or just order lunch in the FitKhao app. However you start, we'll help you eat better.",
 }: {
   title?: string;
   text?: string;
@@ -27,8 +27,8 @@ export function FinalCta({
             <h2 className="display-lg mt-4">{title}</h2>
             <p className="lead mt-5 text-white/75">{text}</p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/meal-plans#finder" size="lg" variant="light" icon={<ArrowRight className="size-4" />}>
-                Build Your Meal Plan
+              <ButtonLink href="/meal-plans#pricing" size="lg" variant="light" icon={<ArrowRight className="size-4" />}>
+                See Meal Plans
               </ButtonLink>
               <ButtonLink href="/menu" size="lg" variant="glass">
                 Explore Food

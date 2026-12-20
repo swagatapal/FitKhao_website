@@ -3,6 +3,8 @@ import generated from "./menu.generated.json";
 /**
  * Outlet menu: dishes anyone can order one at a time, no subscription needed.
  * Regenerate with `npm run sync:menu` (pulls from the FitKhao backend).
+ * Mirrors the app's active outlet menu (GET /api/adm/outlet-dish?isActive=true).
+ * Ordering happens in the FitKhao app only; the website is a catalogue.
  * Meal-plan dishes (220+ bowls and wraps) are chosen by the dietitian and are
  * not part of this list.
  */
@@ -45,27 +47,14 @@ export const dietLabels: Record<Diet, string> = {
   vegan: "Vegan",
 };
 
-/** Display order for categories on the menu page. */
-const categoryOrder = [
-  "Salad",
-  "Ramen",
-  "Wrap",
-  "Pocket",
-  "Rice & Biriyani",
-  "Indian Sides",
-  "Breads",
-  "Soup & Stew",
-  "Noodles",
-  "Pasta",
-  "Indo-Chinese",
-  "Sandwich",
-  "Snacks",
-];
-
-export const categories = [...new Set(dishes.map((d) => d.category))].sort(
-  (a, b) =>
-    (categoryOrder.indexOf(a) + 1 || 99) - (categoryOrder.indexOf(b) + 1 || 99),
-);
+/**
+ * Menu categories exactly as the FitKhao app lists them
+ * (GET /api/adm/outlet-dish-category?isActive=true), limited to categories
+ * that have at least one active dish. Synced by `npm run sync:menu`.
+ */
+export const categories: string[] = (generated as { categories?: string[] }).categories?.length
+  ? (generated as { categories: string[] }).categories
+  : [...new Set(dishes.map((d) => d.category))].sort();
 
 export const getDish = (slug: string) => dishes.find((d) => d.slug === slug);
 

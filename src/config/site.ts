@@ -12,10 +12,10 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
 
   contact: {
-    // TODO(content): add the official support phone, WhatsApp and email.
-    phone: null as string | null,
+    // Same support contacts as the FitKhao app's Help & Support sheet.
+    phone: "9635139595" as string | null,
     whatsapp: null as string | null,
-    email: null as string | null,
+    email: "support@fitkhao.com" as string | null,
     address: "Chandannagar, Hooghly, West Bengal",
   },
 
@@ -36,19 +36,8 @@ export const site = {
     { label: "Explore Food", href: "/menu" },
     { label: "Meal Plans", href: "/meal-plans" },
     { label: "Consult a Dietitian", href: "/consult" },
-    { label: "Book a Test", href: "/diagnostics" },
+    { label: "Book a Test", href: "/diagnostics", badge: "Soon" },
     { label: "About Us", href: "/about" },
-  ],
+    { label: "Contact", href: "/contact" },
+  ] as { label: string; href: string; badge?: string }[],
 } as const;
-
-/**
- * Backend integration. When `apiBase` is empty the site runs in
- * "not connected" mode: forms validate and show a summary, but nothing is
- * sent, charged or confirmed, and the UI says so.
- */
-export const integrations = {
-  apiBase: process.env.NEXT_PUBLIC_FITKHAO_API_BASE ?? "",
-  get connected() {
-    return Boolean(this.apiBase);
-  },
-};

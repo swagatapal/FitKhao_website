@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ArrowRight, Check } from "lucide-react";
-import { pricing, planPrice, perMeal, monthlyRange } from "@/config/pricing";
+import { pricing } from "@/config/pricing";
+import { plans, perMeal, lengthLabel, bestValueCode } from "@/data/plans";
 import { getDish } from "@/data/menu";
 import { formatINR } from "@/lib/format";
 import { ButtonLink } from "@/components/ui/Button";
@@ -35,49 +36,42 @@ export function MealPlanSection() {
             </p>
           </Reveal>
 
-          <Stagger className="mt-10 grid gap-3 sm:grid-cols-3">
-            {pricing.plans.map((p) => (
-              <RevealItem key={p.id}>
-                <div
-                  className={
-                    p.highlight
-                      ? "relative h-full rounded-3xl bg-white p-5 text-ink"
-                      : "h-full rounded-3xl border border-white/15 bg-white/5 p-5 backdrop-blur"
-                  }
-                >
-                  {p.highlight && (
-                    <span className="absolute -top-2.5 right-4 rounded-full bg-saffron px-2.5 py-0.5 text-[11px] font-bold text-brand-950">
-                      Best value
-                    </span>
-                  )}
-                  <p className={p.highlight ? "text-sm font-semibold text-brand-600" : "text-sm font-semibold text-brand-300"}>
-                    {p.days} days
-                  </p>
-                  <p className="mt-2 font-display text-[26px] font-extrabold tracking-tight tabular-nums">
-                    {p.price === "by-area" ? (
-                      <>
-                        <span className="text-sm font-semibold opacity-60">from </span>
-                        {formatINR(monthlyRange.min)}
-                      </>
-                    ) : (
-                      formatINR(planPrice(p))
+          <Stagger className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            {plans.map((p) => {
+              const highlight = p.suggested || p.code === bestValueCode;
+              const pm = perMeal(p);
+              return (
+                <RevealItem key={p.code}>
+                  <div
+                    className={
+                      highlight
+                        ? "relative h-full rounded-3xl bg-white p-5 text-ink"
+                        : "h-full rounded-3xl border border-white/15 bg-white/5 p-5 backdrop-blur"
+                    }
+                  >
+                    {highlight && (
+                      <span className="absolute -top-2.5 right-4 rounded-full bg-saffron px-2.5 py-0.5 text-[11px] font-bold text-brand-950">
+                        {p.suggested ? "Recommended" : "Best value"}
+                      </span>
                     )}
-                  </p>
-                  <p className={p.highlight ? "mt-1 text-xs text-ink-mute" : "mt-1 text-xs text-white/50"}>
-                    ≈ {formatINR(perMeal(p))} a meal
-                  </p>
-                </div>
-              </RevealItem>
-            ))}
+                    <p className={highlight ? "text-sm font-semibold text-brand-600" : "text-sm font-semibold text-brand-300"}>
+                      {p.name} · {lengthLabel(p)}
+                    </p>
+                    <p className="mt-2 font-display text-[26px] font-extrabold tracking-tight tabular-nums">{formatINR(p.price)}</p>
+                    {pm !== null && (
+                      <p className={highlight ? "mt-1 text-xs text-ink-mute" : "mt-1 text-xs text-white/50"}>≈ {formatINR(pm)} a meal</p>
+                    )}
+                  </div>
+                </RevealItem>
+              );
+            })}
           </Stagger>
 
           <Reveal delay={0.15} className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-            <ButtonLink href="/meal-plans#finder" size="lg" icon={<ArrowRight className="size-4" />}>
-              Find My Meal Plan
+            <ButtonLink href="/meal-plans#pricing" size="lg" icon={<ArrowRight className="size-4" />}>
+              Compare plans
             </ButtonLink>
-            <p className="text-sm text-white/50">
-              Prices before {pricing.gstPercent}% GST. 30-day price depends on your area.
-            </p>
+            <p className="text-sm text-white/50">Prices before {pricing.gstPercent}% GST, as in the app. Subscribe in the FitKhao app.</p>
           </Reveal>
         </div>
 

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import Image from "next/image";
 import { BadgeCheck, FileText, GraduationCap, Languages, MessageSquareHeart, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/layout/PageHeader";
-import { ConsultationBooking } from "@/components/booking/ConsultationBooking";
+import { AppBadges } from "@/components/layout/AppBadges";
+import { ButtonLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/misc";
 import { Reveal, Stagger, RevealItem } from "@/components/ui/Reveal";
 import { dietitians } from "@/data/people";
@@ -12,7 +12,7 @@ import { formatINR } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Consult a Dietitian – Book an online consultation",
-  description: `Book a one-to-one online consultation with a FitKhao dietitian for ${formatINR(pricing.consultation.fee)}. No meal plan required.`,
+  description: `One-to-one online consultation with a FitKhao dietitian for ${formatINR(pricing.consultation.fee)}, booked in the FitKhao app. No meal plan required.`,
   alternates: { canonical: "/consult" },
 };
 
@@ -33,7 +33,7 @@ export default function ConsultPage() {
             Expert advice, <span className="text-brand-500">built around you.</span>
           </>
         }
-        lead={`A one-to-one online consultation with a qualified dietitian for ${formatINR(pricing.consultation.fee)}. Book it on its own. A meal plan is optional.`}
+        lead={`A one-to-one online consultation with a qualified dietitian for ${formatINR(pricing.consultation.fee)}. Book it in the FitKhao app. A meal plan is optional.`}
       />
 
       {/* Meet the dietitians */}
@@ -82,15 +82,28 @@ export default function ConsultPage() {
         </div>
       </section>
 
-      {/* Booking */}
+      {/* Booking happens in the app */}
       <section id="book" className="scroll-mt-24 bg-sand/60 py-20 sm:py-28">
         <div className="container-x">
-          <SectionHeading eyebrow="Book online" title="Pick a time that suits you." lead={`Consultations are online, by video or phone, about ${pricing.consultation.durationMinutes} minutes.`} />
-          <div className="mt-12">
-            <Suspense fallback={<div className="h-[560px] animate-pulse rounded-[36px] bg-white" aria-busy="true" />}>
-              <ConsultationBooking />
-            </Suspense>
-          </div>
+          <Reveal className="grid items-center gap-10 rounded-[36px] bg-white p-8 shadow-soft sm:p-12 lg:grid-cols-[1.2fr_1fr]">
+            <div>
+              <SectionHeading
+                eyebrow="Book in the app"
+                title="Pick a time that suits you."
+                lead={`Consultations are online, by video or phone, about ${pricing.consultation.durationMinutes} minutes. Choose your dietitian and slot, pay and join, all in the FitKhao app.`}
+              />
+              <AppBadges className="mt-8" />
+            </div>
+            <div className="rounded-[28px] bg-brand-100 p-6 sm:p-8">
+              <p className="font-display text-xl font-bold">Questions before you book?</p>
+              <p className="mt-2 leading-relaxed text-ink-soft">
+                Leave your number and our team will call you back to explain how consultations work.
+              </p>
+              <ButtonLink href="/support#callback" className="mt-6">
+                Request a call back
+              </ButtonLink>
+            </div>
+          </Reveal>
         </div>
       </section>
 

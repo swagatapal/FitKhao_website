@@ -50,12 +50,12 @@ export default function HowItWorksPage() {
           <Reveal className="grid gap-8 rounded-[40px] bg-brand-100 p-8 sm:p-12 lg:grid-cols-[1.4fr_1fr] lg:items-center">
             <div>
               <h2 className="display-md">Not ready for a plan? Start smaller.</h2>
-              <p className="lead mt-4">Every part of FitKhao can be used on its own: order a single dish, book a consultation, or get tests done.</p>
+              <p className="lead mt-4">Every part of FitKhao can be used on its own in the app: order a single dish or book a consultation. Diagnostic tests are coming soon.</p>
             </div>
             <div className="flex flex-col gap-3">
               <ButtonLink href="/menu" variant="dark" icon={<ArrowRight className="size-4" />}>Explore Food</ButtonLink>
               <ButtonLink href="/consult" variant="outline">Book a Dietitian</ButtonLink>
-              <ButtonLink href="/diagnostics" variant="outline">Book a Diagnostic Test</ButtonLink>
+              <ButtonLink href="/support#callback" variant="outline">Request a call back</ButtonLink>
             </div>
           </Reveal>
         </div>

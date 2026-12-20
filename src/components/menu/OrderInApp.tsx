@@ -1,37 +1,25 @@
 "use client";
 
-import { Plus } from "lucide-react";
-import { useCart } from "@/store/cart";
+import { Plus, Smartphone } from "lucide-react";
+import { useAppGate } from "@/components/app-gate/AppGate";
 import { cn } from "@/lib/format";
-import { QtyStepper } from "./QtyStepper";
 
-export function AddToCart({
-  slug,
+/** Ordering happens in the FitKhao app. This button explains that and links to the stores. */
+export function OrderInApp({
   name,
   variant = "compact",
   className,
 }: {
-  slug: string;
   name: string;
   variant?: "compact" | "full";
   className?: string;
 }) {
-  const { qtyOf, add, setQty, ready } = useCart();
-  const qty = ready ? qtyOf(slug) : 0;
-
-  if (qty > 0) {
-    return (
-      <div className={className}>
-        <QtyStepper value={qty} onChange={(n) => setQty(slug, n)} label={name} tone="brand" size={variant === "full" ? "md" : "sm"} />
-      </div>
-    );
-  }
-
+  const { prompt } = useAppGate();
   return (
     <button
       type="button"
-      onClick={() => add(slug)}
-      aria-label={`Add ${name} to cart`}
+      onClick={() => prompt("order")}
+      aria-label={`Order ${name} in the FitKhao app`}
       className={cn(
         "inline-flex items-center justify-center gap-1.5 rounded-full font-semibold transition-all duration-300 active:scale-95",
         variant === "full"
@@ -40,8 +28,8 @@ export function AddToCart({
         className,
       )}
     >
-      <Plus className="size-4" aria-hidden />
-      {variant === "full" ? "Add to cart" : "Add"}
+      {variant === "full" ? <Smartphone className="size-4" aria-hidden /> : <Plus className="size-4" aria-hidden />}
+      {variant === "full" ? "Order in the app" : "Add"}
     </button>
   );
 }

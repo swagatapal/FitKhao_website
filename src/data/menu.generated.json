@@ -1,5 +1,20 @@
 {
  "syncedAt": "2026-12-20",
+ "categories": [
+  "Breads",
+  "Indian Sides",
+  "Indo-Chinese",
+  "Noodles",
+  "Pasta",
+  "Pocket",
+  "Ramen",
+  "Rice & Biriyani",
+  "Salad",
+  "Sandwich",
+  "Snacks",
+  "Soup & Stew",
+  "Wrap"
+ ],
  "dishes": [
   {
    "id": "DSH257",
