@@ -51,7 +51,7 @@ export default function DiagnosticsPage() {
       </section>
       <section id="tests" className="scroll-mt-28 pb-24 sm:pb-32">
         <div className="container-x">
-          <Reveal className="grid items-center gap-8 overflow-hidden rounded-[36px] bg-brand-950 p-8 text-white sm:p-12 md:grid-cols-[1.3fr_1fr]">
+          <Reveal className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-[36px] bg-brand-950 p-8 text-white sm:p-12 md:grid-cols-[1.3fr_1fr]">
             <div>
               <span className="inline-flex items-center gap-2 rounded-full bg-saffron/20 px-3 py-1 text-sm font-semibold text-saffron">
                 <Clock3 className="size-4" aria-hidden /> Coming soon

@@ -33,7 +33,7 @@ export default function ContactPage() {
         lead="Whether you eat with us, want to invest in FitKhao or open a FitKhao franchise, send us a message and the right team will reply by email."
       />
       <section className="pb-24 sm:pb-32">
-        <div className="container-x grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
+        <div className="container-x grid grid-cols-1 gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
           <aside className="space-y-4 lg:sticky lg:top-32">
             {who.map((w) => (
               <div key={w.title} className="flex gap-4 rounded-[24px] border border-line bg-white p-5">

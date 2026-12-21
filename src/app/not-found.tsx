@@ -3,7 +3,7 @@ import { ButtonLink } from "@/components/ui/Button";
 
 export default function NotFound() {
   return (
-    <div className="container-x grid min-h-[80vh] items-center gap-12 pb-24 pt-32 lg:grid-cols-2">
+    <div className="container-x grid grid-cols-1 min-h-[80vh] items-center gap-12 pb-24 pt-32 lg:grid-cols-2">
       <div>
         <p className="eyebrow">404</p>
         <h1 className="display-lg mt-4">This plate is empty.</h1>

@@ -15,7 +15,7 @@ export function JourneyScroller() {
   useMotionValueEvent(scrollYProgress, "change", (v) => setActive(Math.min(journey.length - 1, Math.max(0, Math.floor(v * journey.length)))));
 
   return (
-    <div ref={ref} className="relative grid gap-12 lg:grid-cols-[1fr_1fr] lg:gap-20">
+    <div ref={ref} className="relative grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1fr] lg:gap-20">
       {/* sticky visual (desktop) */}
       <div className="hidden lg:block">
         <div className="sticky top-28">

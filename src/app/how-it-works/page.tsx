@@ -47,7 +47,7 @@ export default function HowItWorksPage() {
 
       <section className="pb-24">
         <div className="container-x">
-          <Reveal className="grid gap-8 rounded-[40px] bg-brand-100 p-8 sm:p-12 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+          <Reveal className="grid grid-cols-1 gap-8 rounded-[40px] bg-brand-100 p-8 sm:p-12 lg:grid-cols-[1.4fr_1fr] lg:items-center">
             <div>
               <h2 className="display-md">Not ready for a plan? Start smaller.</h2>
               <p className="lead mt-4">Every part of FitKhao can be used on its own in the app: order a single dish or book a consultation. Diagnostic tests are coming soon.</p>

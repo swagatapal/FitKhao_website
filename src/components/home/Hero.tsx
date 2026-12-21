@@ -37,7 +37,7 @@ export function Hero() {
         <div className="absolute right-0 top-1/3 size-[520px] rounded-full bg-[#f4eedb] blur-3xl" />
       </div>
 
-      <div className="container-x grid items-center gap-10 pb-14 sm:gap-14 sm:pb-16 lg:grid-cols-[1.05fr_1fr] lg:gap-10 lg:pb-24">
+      <div className="container-x grid grid-cols-1 items-center gap-10 pb-14 sm:gap-14 sm:pb-16 lg:grid-cols-[1.05fr_1fr] lg:gap-10 lg:pb-24">
         <div className="relative z-10">
           <motion.p
             initial={{ opacity: 0, y: 12 }}
@@ -46,7 +46,9 @@ export function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/70 py-1.5 pl-1.5 pr-4 text-sm font-medium text-brand-800 backdrop-blur"
           >
             <span className="rounded-full bg-brand-500 px-2.5 py-0.5 text-xs font-bold text-white">11</span>
-            nutrition categories<span className="hidden min-[400px]:inline">, one dietitian-led platform</span>
+            <span>
+              nutrition categories<span className="hidden min-[400px]:inline">, one dietitian-led platform</span>
+            </span>
           </motion.p>
 
           <h1 className="mt-7 font-display text-[clamp(2.7rem,1.2rem+4.4vw,5.1rem)] font-extrabold leading-[0.98] tracking-[-0.035em] text-ink">

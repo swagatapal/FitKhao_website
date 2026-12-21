@@ -108,7 +108,7 @@ export function EnquiryForm() {
     <form onSubmit={submit} noValidate className="relative space-y-6 rounded-[32px] bg-white p-6 shadow-soft sm:p-10">
       <fieldset>
         <legend className="mb-3 text-sm font-semibold">I am a…</legend>
-        <div role="radiogroup" className="grid gap-2.5 sm:grid-cols-3">
+        <div role="radiogroup" className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
           {enquiryCategories.map((c) => {
             const Icon = icons[c.id];
             const selected = category === c.id;
@@ -142,7 +142,7 @@ export function EnquiryForm() {
         </div>
       </fieldset>
 
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <Field id="enq-fullName" label="Full name" error={errors.fullName}>
           <input
             id="enq-fullName"

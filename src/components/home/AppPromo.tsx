@@ -57,7 +57,7 @@ export function AppPromo() {
     <section className="pb-24 sm:pb-32">
       <div className="container-x">
         <div className="relative overflow-hidden rounded-[44px] bg-[radial-gradient(140%_120%_at_100%_0%,#dcebd3_0%,#eaf3e5_40%,#f5f8ef_100%)] px-6 py-16 sm:px-12 lg:px-16 lg:py-20">
-          <div className="grid items-center gap-14 lg:grid-cols-[1.1fr_1fr]">
+          <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1.1fr_1fr]">
             <Reveal>
               <p className="eyebrow mb-4">
                 <span className="h-px w-6 bg-current" /> The FitKhao app
@@ -67,7 +67,7 @@ export function AppPromo() {
                 Order food, follow your diet chart, book consultations and tests, and talk to your dietitian, all in
                 one app.
               </p>
-              <ul className="mt-10 grid gap-5 sm:grid-cols-2">
+              <ul className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
                 {features.map((f) => (
                   <li key={f.title} className="flex gap-4">
                     <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-white text-brand-600 shadow-soft">

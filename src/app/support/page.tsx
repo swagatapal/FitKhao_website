@@ -36,7 +36,7 @@ export default function SupportPage() {
       />
 
       <section className="pb-16">
-        <div className="container-x grid gap-4 sm:grid-cols-3">
+        <div className="container-x grid grid-cols-1 gap-4 sm:grid-cols-3">
           {channels.map((c) => {
             const internal = c.href.startsWith("/");
             const Comp = internal ? Link : "a";
@@ -44,7 +44,7 @@ export default function SupportPage() {
               <Comp
                 key={c.label}
                 href={c.href}
-                className="group flex items-center gap-4 rounded-[24px] bg-white p-5 shadow-soft transition hover:shadow-lift"
+                className="group flex min-w-0 items-center gap-4 rounded-[24px] bg-white p-5 shadow-soft transition hover:shadow-lift"
               >
                 <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-brand-100 text-brand-700">
                   <c.icon className="size-5" aria-hidden />
@@ -61,7 +61,7 @@ export default function SupportPage() {
       </section>
 
       <section id="callback" className="scroll-mt-28 bg-sand/60 py-20 sm:py-28">
-        <div className="container-x grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
+        <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
           <div>
             <SectionHeading
               eyebrow="Request a call back"
@@ -83,7 +83,7 @@ export default function SupportPage() {
       </section>
 
       <section className="py-20 sm:py-28">
-        <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <SectionHeading eyebrow="FAQ" title="Common questions." lead="Can't find your answer? Call us or request a call back." />
           <FaqList items={faqs} />
         </div>

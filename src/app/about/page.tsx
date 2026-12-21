@@ -54,7 +54,7 @@ export default function AboutPage() {
       />
 
       <section className="pb-24">
-        <div className="container-x grid gap-5 lg:grid-cols-[1.2fr_1fr]">
+        <div className="container-x grid grid-cols-1 gap-5 lg:grid-cols-[1.2fr_1fr]">
           <Reveal className="relative aspect-[4/3] overflow-hidden rounded-[40px] bg-brand-800 lg:aspect-auto lg:min-h-[520px]">
             <Image src="/dishes/fitkhao-special-veg-multigrain-wrap.webp" alt="FitKhao special veg multigrain wrap" fill sizes="(min-width:1024px) 700px, 100vw" className="object-cover" />
           </Reveal>
@@ -78,7 +78,7 @@ export default function AboutPage() {
       <section className="bg-sand/60 py-20 sm:py-32">
         <div className="container-x">
           <SectionHeading eyebrow="Our approach" title="A nutrition platform, not a cloud kitchen." lead="Kitchens cook. Apps coach. FitKhao connects the dietitian, the plan and the meal into one loop." />
-          <Stagger className="mt-14 grid gap-5 sm:grid-cols-2">
+          <Stagger className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2">
             {approach.map((a) => (
               <RevealItem key={a.title}>
                 <div className="h-full rounded-[32px] bg-white p-8 shadow-soft">
@@ -95,7 +95,7 @@ export default function AboutPage() {
       </section>
 
       <section className="py-20 sm:py-32">
-        <div className="container-x grid items-center gap-12 lg:grid-cols-2">
+        <div className="container-x grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <Reveal className="relative">
             <div className="relative aspect-square overflow-hidden rounded-[40px] bg-brand-800">
               <Image src="/dishes/chicken-ramen-bowl-classic.webp" alt="" fill sizes="(min-width:1024px) 560px, 100vw" className="object-cover" />
@@ -116,7 +116,7 @@ export default function AboutPage() {
                 experience. The team cooks four meals a day for each subscriber from their chart, and the outlet menu for
                 anyone who orders one dish at a time.
               </p>
-              <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+              <ul className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {["FSSAI-licensed kitchen", "220+ plan-only bowls and wraps", `${conditions.length} nutrition categories`, "Packed and routed for delivery"].map((t) => (
                   <li key={t} className="rounded-2xl border border-line bg-white px-4 py-3 font-medium">
                     {t}
@@ -131,7 +131,7 @@ export default function AboutPage() {
       <section className="bg-brand-950 py-24 text-white sm:py-32">
         <div className="container-x">
           <SectionHeading tone="dark" eyebrow="The people" title="The team behind FitKhao." lead="A core team across technology, growth, nutrition and the kitchen, with advisors from medicine, pharmaceutical technology and academia." />
-          <Stagger className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <Stagger className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {coreTeam.map((p) => (
               <RevealItem key={p.name}>
                 <div className="h-full rounded-[28px] border border-white/10 bg-white/5 p-6">
@@ -143,7 +143,7 @@ export default function AboutPage() {
             ))}
           </Stagger>
           <h3 className="mt-16 text-sm font-semibold uppercase tracking-[0.14em] text-white/40">Advisory board</h3>
-          <ul className="mt-6 grid gap-x-10 gap-y-6 sm:grid-cols-2">
+          <ul className="mt-6 grid grid-cols-1 gap-x-10 gap-y-6 sm:grid-cols-2">
             {advisors.map((a) => (
               <li key={a.name} className="border-t border-white/10 pt-5">
                 <p className="font-display text-lg font-bold">{a.name}</p>
@@ -155,10 +155,10 @@ export default function AboutPage() {
       </section>
 
       <section className="py-24">
-        <div className="container-x grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
+        <div className="container-x grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
           <SectionHeading eyebrow="Where we are" title="Rooted in Bengal." lead={`FitKhao started in Chandannagar, where our kitchen is based. ${site.slogan}`} />
           <Reveal delay={0.1}>
-            <ul className="grid gap-3 sm:grid-cols-2">
+            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {serviceAreas.map((a) => (
                 <li key={a.id} className="flex items-center justify-between gap-3 rounded-3xl border border-line bg-white p-5">
                   <span>

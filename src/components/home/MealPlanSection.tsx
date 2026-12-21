@@ -19,7 +19,7 @@ export function MealPlanSection() {
     <section className="relative overflow-hidden bg-brand-950 py-24 text-white sm:py-32">
       <div className="grain pointer-events-none absolute inset-0" />
       <div aria-hidden className="pointer-events-none absolute -right-40 top-0 size-[700px] rounded-full bg-brand-600/25 blur-3xl" />
-      <div className="container-x relative grid gap-16 lg:grid-cols-[1fr_1.1fr] lg:items-center">
+      <div className="container-x relative grid grid-cols-1 gap-16 lg:grid-cols-[1fr_1.1fr] lg:items-center">
         <div>
           <Reveal>
             <p className="eyebrow mb-4 text-brand-300">
@@ -115,7 +115,7 @@ export function MealPlanSection() {
                 );
               })}
             </div>
-            <ul className="grid gap-2 px-3 py-4 text-sm text-white/75 sm:grid-cols-2">
+            <ul className="grid grid-cols-1 gap-2 px-3 py-4 text-sm text-white/75 sm:grid-cols-2">
               {["Chart from 220+ FitKhao dishes", "Cooked fresh in our kitchen", "Delivered daily", `Reviewed every ${pricing.reviewEveryDays} days`].map((t) => (
                 <li key={t} className="flex items-center gap-2">
                   <Check className="size-4 text-brand-300" aria-hidden /> {t}

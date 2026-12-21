@@ -71,7 +71,7 @@ export default async function DishPage({ params }: PageProps<"/menu/[slug]">) {
           </Link>
         </nav>
 
-        <div className="mt-8 grid gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+        <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
           <Reveal>
             <div className="relative aspect-square overflow-hidden rounded-[40px] bg-brand-800 shadow-float lg:sticky lg:top-28">
               <Image src={dish.image} alt={dish.name} fill preload sizes="(min-width:1024px) 600px, 100vw" className="object-cover" />
@@ -135,7 +135,7 @@ export default async function DishPage({ params }: PageProps<"/menu/[slug]">) {
               )}
             </Reveal>
 
-            <Reveal delay={0.12} className="mt-6 grid gap-4 sm:grid-cols-2">
+            <Reveal delay={0.12} className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
               {dish.ingredients.length > 0 && (
                 <div className="rounded-3xl border border-line bg-white p-6 sm:col-span-2">
                   <h2 className="font-display text-lg font-bold">What&apos;s in it</h2>

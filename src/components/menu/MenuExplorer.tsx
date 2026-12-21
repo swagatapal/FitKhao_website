@@ -222,7 +222,7 @@ export function MenuExplorer() {
         </div>
       </div>
 
-      <div className="mt-8 grid gap-10 lg:grid-cols-[240px_1fr]">
+      <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[240px_1fr]">
         <aside className="hidden lg:block" aria-label="Filters">
           <div className="sticky top-[230px]">{filterPanel}</div>
         </aside>

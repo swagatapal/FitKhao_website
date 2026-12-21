@@ -40,7 +40,7 @@ export default function ConsultPage() {
       <section className="pb-20">
         <div className="container-x">
           {dietitians.map((d) => (
-            <Reveal key={d.id} className="grid overflow-hidden rounded-[36px] bg-brand-100 md:grid-cols-[minmax(0,340px)_1fr]">
+            <Reveal key={d.id} className="grid grid-cols-1 overflow-hidden rounded-[36px] bg-brand-100 md:grid-cols-[minmax(0,340px)_1fr]">
               <div className="flex items-center justify-center p-8 md:p-10">
                 <div className="relative size-60 overflow-hidden rounded-full bg-white ring-8 ring-white shadow-lift sm:size-72">
                   <Image src={d.photo} alt={`${d.name}, ${d.role}`} fill sizes="288px" className="scale-[1.04] object-cover" />
@@ -51,7 +51,7 @@ export default function ConsultPage() {
                 <h2 className="display-md mt-3">{d.name}</h2>
                 <p className="mt-1 text-lg text-ink-soft">{d.role}</p>
                 <p className="mt-5 max-w-xl leading-relaxed text-ink-soft">{d.bio}</p>
-                <div className="mt-8 grid gap-6 sm:grid-cols-2">
+                <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
                   <div>
                     <p className="flex items-center gap-2 text-sm font-semibold">
                       <GraduationCap className="size-4 text-brand-600" aria-hidden /> Qualifications & experience
@@ -85,7 +85,7 @@ export default function ConsultPage() {
       {/* Booking happens in the app */}
       <section id="book" className="scroll-mt-24 bg-sand/60 py-20 sm:py-28">
         <div className="container-x">
-          <Reveal className="grid items-center gap-10 rounded-[36px] bg-white p-8 shadow-soft sm:p-12 lg:grid-cols-[1.2fr_1fr]">
+          <Reveal className="grid grid-cols-1 items-center gap-10 rounded-[36px] bg-white p-8 shadow-soft sm:p-12 lg:grid-cols-[1.2fr_1fr]">
             <div>
               <SectionHeading
                 eyebrow="Book in the app"
@@ -110,7 +110,7 @@ export default function ConsultPage() {
       <section className="py-24">
         <div className="container-x">
           <SectionHeading eyebrow="What we cover" title="What happens in a consultation." />
-          <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <Stagger className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {covers.map((c) => (
               <RevealItem key={c.title}>
                 <div className="h-full rounded-[28px] border border-line bg-white p-7">

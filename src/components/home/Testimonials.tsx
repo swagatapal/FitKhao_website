@@ -6,7 +6,7 @@ import { Reveal } from "@/components/ui/Reveal";
 export function Testimonials() {
   return (
     <section className="py-20 sm:py-32">
-      <div className="container-x grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+      <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <Reveal className="relative order-last aspect-square overflow-hidden rounded-[40px] bg-brand-800 lg:order-first">
           <Image src="/dishes/gf-vegan-ramen-bowl-refreshing.webp" alt="FitKhao vegan ramen bowl, refreshing" fill sizes="(min-width:1024px) 520px, 100vw" className="object-cover" />
           <div className="absolute bottom-5 left-5 rounded-full bg-white/90 px-4 py-2 text-sm font-semibold text-brand-800 backdrop-blur">
