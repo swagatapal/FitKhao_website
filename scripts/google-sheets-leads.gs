@@ -18,6 +18,8 @@
  * If you edit this script later, use Deploy → Manage deployments → Edit → New version,
  * so the URL stays the same.
  */
+var SHEET_ID = "1XGbH-8TEZsLPyf0PojOIa_Oy8A3MncxVslxkkNJkIYI";
+
 function doPost(e) {
   var body;
   try {
@@ -39,7 +41,9 @@ function doPost(e) {
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
-    var ss = SpreadsheetApp.getActiveSpreadsheet();
+    // Works both when opened from the sheet (Extensions → Apps Script)
+    // and as a standalone project created at script.google.com.
+    var ss = SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById(SHEET_ID);
     var sh = ss.getSheetByName(name);
     if (!sh) {
       sh = ss.insertSheet(name);
