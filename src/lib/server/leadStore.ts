@@ -122,6 +122,12 @@ let queue: Promise<unknown> = Promise.resolve();
 
 export function appendLead(sheet: SheetName, row: Record<string, unknown>): Promise<void> {
   if (sheetsWebhook) return appendToGoogleSheet(sheet, row);
+  if (process.env.VERCEL) {
+    // Vercel's file system is read-only, so the Excel fallback can't work there.
+    return Promise.reject(
+      new Error("GOOGLE_SHEETS_WEBHOOK_URL is not set in Vercel's Environment Variables; leads cannot be saved."),
+    );
+  }
   const job = queue.then(async () => {
     await fs.mkdir(path.dirname(leadsFile), { recursive: true });
     const wb = new ExcelJS.Workbook();
