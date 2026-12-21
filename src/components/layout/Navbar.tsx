@@ -42,7 +42,7 @@ export function Navbar() {
           <nav
             aria-label="Main"
             className={cn(
-              "flex h-16 items-center justify-between gap-4 rounded-full pl-4 pr-2 transition-all duration-500 sm:pl-5",
+              "flex h-16 min-w-0 items-center justify-between gap-3 rounded-full pl-4 pr-2 transition-all duration-500 sm:pl-5",
               scrolled
                 ? "border border-line/80 bg-white/80 shadow-soft backdrop-blur-xl"
                 : "border border-transparent bg-white/50 backdrop-blur-md",
@@ -52,14 +52,14 @@ export function Navbar() {
               <Logo />
             </Link>
 
-            <ul className="hidden items-center xl:flex">
+            <ul className="hidden min-w-0 items-center xl:flex">
               {site.nav.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
                     className={cn(
-                      "relative rounded-full px-3 py-2 text-[14.5px] font-medium transition-colors",
+                      "relative whitespace-nowrap rounded-full px-2.5 py-2 text-[14px] font-medium transition-colors 2xl:px-3 2xl:text-[14.5px]",
                       isActive(item.href) ? "text-brand-700" : "text-ink-soft hover:text-ink",
                     )}
                   >
@@ -81,18 +81,20 @@ export function Navbar() {
               ))}
             </ul>
 
-            <div className="flex items-center gap-1.5">
+            <div className="flex shrink-0 items-center gap-1.5">
+              {/* Full label on tablets; icon only once the desktop links share the bar, so they never wrap. */}
               <button
                 type="button"
                 onClick={() => prompt("login")}
-                className="hidden h-11 items-center gap-2 rounded-full px-4 text-[14.5px] font-semibold text-ink hover:bg-ink/5 sm:inline-flex"
+                title="Login / Sign Up"
+                className="hidden h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full px-4 text-[14.5px] font-semibold text-ink hover:bg-ink/5 sm:inline-flex xl:w-11 xl:px-0"
               >
-                <UserRound className="size-4" aria-hidden />
-                Login / Sign Up
+                <UserRound className="size-4 shrink-0" aria-hidden />
+                <span className="xl:sr-only">Login / Sign Up</span>
               </button>
               <Link
                 href="/support"
-                className="inline-flex h-11 items-center gap-2 rounded-full bg-ink px-3.5 text-[14.5px] font-semibold text-white transition hover:bg-brand-800 sm:px-4"
+                className="inline-flex h-11 items-center gap-2 whitespace-nowrap rounded-full bg-ink px-3.5 text-[14.5px] font-semibold text-white transition hover:bg-brand-800 sm:px-4"
                 aria-label="Help & Support"
               >
                 <Headset className="size-[18px]" aria-hidden />

@@ -69,7 +69,7 @@ export function HowItWorksPreview() {
           }
         />
 
-        <Stagger className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <Stagger className="mt-16 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
             <RevealItem key={s.title}>
               <div className="group relative h-full overflow-hidden rounded-[28px] bg-white p-2 shadow-soft transition-shadow duration-500 hover:shadow-lift">

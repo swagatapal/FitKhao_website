@@ -84,7 +84,7 @@ export function CallbackForm({ className }: { className?: string }) {
 
   return (
     <form onSubmit={submit} noValidate className={cn("relative space-y-5 rounded-[28px] bg-white p-6 shadow-soft sm:p-8", className)}>
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <Field id="cb-name" label="Your name" error={errors.name}>
           <input
             id="cb-name"

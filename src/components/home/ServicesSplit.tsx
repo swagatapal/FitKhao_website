@@ -25,10 +25,10 @@ export function ServicesSplit() {
           </p>
         </Reveal>
 
-        <div className="mt-16 grid gap-5 lg:grid-cols-[1.15fr_1fr]">
+        <div className="mt-16 grid grid-cols-1 gap-5 lg:grid-cols-[1.15fr_1fr]">
           {/* Consultation */}
           <Reveal className="relative overflow-hidden rounded-[36px] bg-brand-100">
-            <div className="grid h-full sm:grid-cols-[1fr_0.85fr]">
+            <div className="grid grid-cols-1 h-full sm:grid-cols-[1fr_0.85fr]">
               <div className="flex flex-col p-8 sm:p-10">
                 <Pill tone="white" className="self-start">
                   <Video className="size-3.5" aria-hidden /> Dietitian consultation

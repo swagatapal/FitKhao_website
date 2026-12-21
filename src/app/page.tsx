@@ -50,7 +50,7 @@ export default function HomePage() {
       <Testimonials />
       <AppPromo />
       <section id="faq" className="scroll-mt-28 pb-24 sm:pb-32">
-        <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <SectionHeading eyebrow="FAQ" title="Questions, answered." lead="Anything else? Ask us in the FitKhao app." />
           <FaqList items={faqs} />
         </div>

@@ -69,7 +69,7 @@ export default function MealPlansPage() {
 
       {/* Journey */}
       <section className="py-16 sm:py-24">
-        <div className="container-x grid gap-14 lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="container-x grid grid-cols-1 gap-14 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="lg:sticky lg:top-32 lg:self-start">
             <SectionHeading eyebrow="Your journey" title="Six steps, one loop." lead="From choosing your goal to your fortnightly review, every step is connected." />
             <Reveal delay={0.1} className="relative mt-10 hidden aspect-[4/3] overflow-hidden rounded-[36px] bg-brand-800 lg:block">
@@ -111,7 +111,7 @@ export default function MealPlansPage() {
       {/* Start in the app */}
       <section id="start" className="scroll-mt-24 py-20 sm:py-28">
         <div className="container-x">
-          <Reveal className="grid items-center gap-10 rounded-[36px] bg-brand-100 p-8 sm:p-12 lg:grid-cols-[1.2fr_1fr]">
+          <Reveal className="grid grid-cols-1 items-center gap-10 rounded-[36px] bg-brand-100 p-6 sm:p-12 lg:grid-cols-[1.2fr_1fr]">
             <div>
               <p className="eyebrow">Start your plan</p>
               <h2 className="display-md mt-3">Subscribe in the FitKhao app.</h2>
@@ -136,7 +136,7 @@ export default function MealPlansPage() {
 
       {/* Plan vs a la carte */}
       <section className="pb-24 sm:pb-32">
-        <div className="container-x grid gap-12 lg:grid-cols-2">
+        <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-2">
           <div>
             <SectionHeading eyebrow="Plan or single dishes?" title="Two ways to eat with FitKhao." lead="A plan is a dietitian-led routine. Single dishes are for whenever you're hungry. You can do both." />
             <Reveal delay={0.1} className="mt-10 overflow-hidden rounded-[28px] border border-line bg-white">

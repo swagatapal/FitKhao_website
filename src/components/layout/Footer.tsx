@@ -42,7 +42,7 @@ export function Footer() {
     <footer className="relative overflow-hidden bg-brand-950 text-white">
       <div className="grain pointer-events-none absolute inset-0" />
       <div className="container-x relative pt-20 pb-10">
-        <div className="grid gap-14 lg:grid-cols-[1.3fr_2fr]">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-[1.3fr_2fr]">
           <div>
             <Logo tone="light" />
             <p className="mt-6 max-w-sm text-lg leading-relaxed text-white/70">

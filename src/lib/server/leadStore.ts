@@ -1,12 +1,16 @@
 import "server-only";
 
 /**
- * Saves website leads to an Excel workbook on the server.
+ * Saves website leads to a Google Sheet, or to an Excel workbook on the server.
  *
  *   Sheet "Enquiries"  contact form (customer / investor / franchisee)
  *   Sheet "Callbacks"  request-a-call-back form
  *
- * The file lives at LEADS_XLSX_PATH (default: <project>/data/fitkhao-leads.xlsx).
+ * Google Sheets: set GOOGLE_SHEETS_WEBHOOK_URL and GOOGLE_SHEETS_SECRET (see
+ * scripts/google-sheets-leads.gs for the Apps Script and setup steps). When the
+ * URL is set, rows go only to the Google Sheet.
+ *
+ * Otherwise the Excel file lives at LEADS_XLSX_PATH (default: <project>/data/fitkhao-leads.xlsx).
  * The host must keep that path on persistent disk: serverless hosts such as
  * Vercel wipe local files between requests. Download the workbook from
  * GET /api/leads/export with the LEADS_EXPORT_KEY.
@@ -87,9 +91,37 @@ function prepareSheet(wb: ExcelJS.Workbook, name: SheetName) {
   return ws;
 }
 
+function buildValues(row: Record<string, unknown>) {
+  const values: Record<string, unknown> = { submittedAt: istNow(), status: "New" };
+  for (const [k, v] of Object.entries(row)) values[k] = safeCell(v);
+  return values;
+}
+
+const sheetsWebhook = process.env.GOOGLE_SHEETS_WEBHOOK_URL;
+
+async function appendToGoogleSheet(sheet: SheetName, row: Record<string, unknown>) {
+  const values = buildValues(row);
+  const res = await fetch(sheetsWebhook!, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      secret: process.env.GOOGLE_SHEETS_SECRET ?? "",
+      sheet,
+      headers: sheets[sheet].map((c) => c.header),
+      values: sheets[sheet].map((c) => String(values[c.key] ?? "")),
+    }),
+    redirect: "follow", // Apps Script answers via a redirect to googleusercontent.com
+    signal: AbortSignal.timeout(15000),
+    cache: "no-store",
+  });
+  const out = (await res.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
+  if (!res.ok || !out?.ok) throw new Error(`Google Sheets save failed (${res.status}): ${out?.error ?? "no JSON reply"}`);
+}
+
 let queue: Promise<unknown> = Promise.resolve();
 
 export function appendLead(sheet: SheetName, row: Record<string, unknown>): Promise<void> {
+  if (sheetsWebhook) return appendToGoogleSheet(sheet, row);
   const job = queue.then(async () => {
     await fs.mkdir(path.dirname(leadsFile), { recursive: true });
     const wb = new ExcelJS.Workbook();
@@ -101,9 +133,7 @@ export function appendLead(sheet: SheetName, row: Record<string, unknown>): Prom
     else wb.creator = "FitKhao website";
     (Object.keys(sheets) as SheetName[]).forEach((n) => prepareSheet(wb, n));
     const ws = prepareSheet(wb, sheet);
-    const values: Record<string, unknown> = { submittedAt: istNow(), status: "New" };
-    for (const [k, v] of Object.entries(row)) values[k] = safeCell(v);
-    const added = ws.addRow(values);
+    const added = ws.addRow(buildValues(row));
     added.alignment = { vertical: "top", wrapText: true };
 
     const tmp = `${leadsFile}.${process.pid}.${Date.now()}.tmp`;
