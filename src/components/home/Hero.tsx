@@ -149,7 +149,7 @@ export function Hero() {
                 fill
                 preload
                 sizes="(min-width: 1024px) 460px, 80vw"
-                className="scale-[1.12] object-cover"
+                className="object-cover"
               />
             </div>
           </motion.div>
